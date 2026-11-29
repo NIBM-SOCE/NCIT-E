@@ -23,7 +23,7 @@ Teaching weeks 16 and 17. The Board of Examiners meets after the assessment wind
 
 ## To enter assessment
 
-Attend at least 16 of 20 sessions (80%). Practical sessions missed require a documented make-up.
+Attend at least 16 of 20 sessions (80%), in class or live online. Practical sessions missed require a documented make-up. Watching a recording does not count as attendance.
 
 ## Briefs and rubrics
 

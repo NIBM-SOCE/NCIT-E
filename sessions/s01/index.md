@@ -111,12 +111,12 @@ Sri Lanka is inside a 2026 to 2031 education reform transition. Reforms roll out
 
 This is the position the programme records for each band:
 
-<figure class="diagram" markdown="0"><img src="img/versions.svg" alt="Timeline from 2016 to 2031 with the reform transition shaded from 2026. Grades 6 to 9: 2018 material, stable. Ordinary Level: in use here, the 2015 (Grade 10) and 2016 (Grade 11) syllabuses; a Grade 10 revision reported for 2026 or 2028 is unconfirmed; Grade 11 revision planned 2027. Advanced Level: the 2017 syllabus is current." loading="lazy"><figcaption>Three bands, three positions. Only the Ordinary Level revision is unconfirmed. Until it is, the programme uses the 2015 and 2016 syllabuses.</figcaption></figure>
+<figure class="diagram" markdown="0"><img src="img/versions.svg" alt="Timeline from 2014 to 2031 with the reform transition shaded from 2026. Grades 6 to 9: 2018 material, stable for Cohorts 1 and 2, with the Grade 6 reform due in 2027. Ordinary Level: in use here, the Grade 10 syllabus from 2015 and the Grade 11 syllabus from 2016; a new Grade 10 syllabus is expected in 2028 or 2029. Advanced Level: the 2017 syllabus is current." loading="lazy"><figcaption>Three bands, three positions. Grades 6 to 9 change from 2027. Ordinary Level uses the 2015 and 2016 syllabuses until a new one is confirmed.</figcaption></figure>
 
 | Band | Syllabus version |
 |---|---|
-| Grades 6 to 9 | National Institute of Education Grade 6 to 9 ICT material, published from 2018 (Grade 6). The most stable band at present |
-| Ordinary Level (Grades 10 and 11) | **In use here:** the National Institute of Education syllabus implemented from 2015 (Grade 10) and from 2016 (Grade 11), the latest versions the programme holds. **Not yet confirmed:** Grade 10 ICT has been reported as revised in 2026, while the reform roadmap indicates Grade 10 implementation in 2028. A Grade 11 revision is planned for 2027. Check which version your class uses |
+| Grades 6 to 9 | National Institute of Education Grade 6 to 9 ICT material, published from 2018 (Grade 6). Stable for Cohorts 1 and 2. The Grade 6 reform has been postponed to 2027, so expect change from then |
+| Ordinary Level (Grades 10 and 11) | **In use here:** the National Institute of Education syllabus implemented from 2015 (Grade 10) and from 2016 (Grade 11), the latest versions the programme holds. **Coming:** Ministry of Education sources place a new Grade 10 syllabus in 2028; one Ministry interview gave 2029. No source confirms a Grade 10 revision in use in 2026. Check which version your class uses |
 | Advanced Level (Grades 12 and 13) | The 2017 syllabus is the current published National Institute of Education syllabus |
 
 The rule that follows is simple: **always name the {% include term.html t="syllabus-version" %}.** "The current Ordinary Level syllabus" does not tell anyone which document you mean. In a transition, a lesson built from it can mix content from an older version with content from a revision that is not yet taught.
@@ -168,14 +168,20 @@ There are **20 sessions of 3 hours**: 15 contact sessions, one a week for 15 tea
 
 | Practical session | Unit | Teaching week |
 |---|---|---|
-| Session 4: Accessibility and inclusive design workshop (Universal Design for Learning) | M2 | 3 |
-| Session 6: Low-resource and device-scarce teaching practical | M3 | 4 |
-| Sessions 8 and 9: Sinhala and Tamil digital content creation lab | M4 | 5 and 6 |
-| Session 19: ICT learning environment observation | M9 | 14 |
+| Session 4: Accessibility and inclusive design workshop (Universal Design for Learning) | Unit M2, How People Learn Computing | 3 |
+| Session 6: Low-resource and device-scarce teaching practical | Unit M3, Teaching Computer Systems and Hardware | 4 |
+| Sessions 8 and 9: Sinhala and Tamil digital content creation lab | Unit M4, Teaching Software, Operating Systems and Productivity Tools | 5 and 6 |
+| Session 19: ICT learning environment debrief. You observe your own school beforehand, as part of independent study | Unit M9, Lesson Design, Assessment and the ICT Learning Environment | 14 |
+
+### How you join
+
+Weekdays, 5.30 pm to 8.30 pm, on one or two weekdays a week. Join in class at NIBM or live online. You choose each time, for every session, including the practical sessions.
 
 ### Attendance
 
-Attend at least 16 of 20 sessions (80%). Practical sessions missed require a documented make-up.
+Attend at least 16 of 20 sessions (80%), in class or live online. Practical sessions missed require a documented make-up.
+
+Watching a recording does not count as attendance.
 
 The second sentence is there because three of the practical sessions, the accessibility workshop and the two lab sessions, teach content that appears nowhere else in the programme.
 

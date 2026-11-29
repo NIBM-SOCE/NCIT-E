@@ -20,7 +20,7 @@ independent-study:
   def: "The reading, tasks and preparation you do between sessions. It is 90 of the 150 notional hours."
 practical-session:
   term: "practical session"
-  def: "One of the five 3-hour workshop, practical, lab or observation sessions. Each sits inside the unit whose content it teaches. A missed practical needs a documented make-up."
+  def: "One of the five 3-hour workshop, practical, lab or debrief sessions. Each sits inside the unit whose content it teaches. A missed practical needs a documented make-up."
 syllabus-version:
   term: "syllabus version"
   def: "The specific published syllabus, with its year, that a lesson is taught against. During a reform transition, two versions can be in circulation at once."

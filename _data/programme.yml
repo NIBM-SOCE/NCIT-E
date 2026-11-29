@@ -32,7 +32,7 @@ sessions:
   - { n: 16, code: "S16", unit: "M8", week: 12, type: "Contact", title: "Digital safety, ethics and AI literacy, part 1", ilos: [], feeds: [], url: "/sessions/s16/" }
   - { n: 17, code: "S17", unit: "M8", week: 13, type: "Contact", title: "Digital safety, ethics and AI literacy, part 2", ilos: [], feeds: [], url: "/sessions/s17/" }
   - { n: 18, code: "S18", unit: "M9", week: 14, type: "Contact", title: "Lesson design and assessment", ilos: [], feeds: [], url: "/sessions/s18/" }
-  - { n: 19, code: "S19", unit: "M9", week: 14, type: "Practical", title: "ICT learning environment observation", ilos: [], feeds: [], url: "/sessions/s19/" }
+  - { n: 19, code: "S19", unit: "M9", week: 14, type: "Practical", title: "ICT learning environment debrief", ilos: [], feeds: [], url: "/sessions/s19/" }
   - { n: 20, code: "S20", unit: "M9", week: 15, type: "Contact", title: "Resources, integrity and your lesson package", ilos: [], feeds: [], url: "/sessions/s20/" }
 ilos:
   - { n: 1, text: "Plan an ICT lesson for your own grade band, given a versioned syllabus outcome, that moves learners from their prior mental model to the target concept and includes a diagnostic question, a formative check and a low-resource fallback." }
