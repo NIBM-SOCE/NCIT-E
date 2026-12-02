@@ -1,9 +1,9 @@
 # NIBM Certified ICT Teacher: Essentials (NCIT-E)
 
-**Version:** v0.1 · **Date:** 26 November 2026  
+**Version:** v0.2 · **Date:** 2 December 2026  
 **Status:** Draft  
 **Owner:** Programme Lead  
-**Source:** NCIT KT Kit v3.4
+**Source:** NCIT KT Kit v4.0
 
 Candidate materials for NCIT-E, the Essentials level of the NIBM Certified ICT Teacher
 programme, School of Computing & Engineering, National Institute of Business Management.
@@ -28,6 +28,8 @@ Materials are posted unit by unit, once each unit pack has been reviewed and rel
 | Grade band | Grade 6 to A/L. You complete A2 and A3 in your own teaching band |
 | Composition | 43% pedagogy, 32% ICT content, 25% policy, assessment, safeguarding and professional practice |
 | Delivery language | English |
+| Schedule | Weekdays, 5.30 pm to 8.30 pm, on one or two weekdays a week |
+| Mode | Every session runs in class at NIBM and live online on Microsoft Teams. You choose each time |
 | Standards | Designed in alignment with the UNESCO ICT Competency Framework for Teachers (v3). Mapped to the ISTE Standards for Educators |
 
 ## Units
@@ -72,15 +74,15 @@ keeps its place in the order.
 | 12 | S16 | M8 | Contact |
 | 13 | S17 | M8 | Contact |
 | 14 | S18 | M9 | Contact |
-| 14 | S19 | M9 | Practical: ICT learning environment observation |
+| 14 | S19 | M9 | Practical: ICT learning environment debrief (you observe your own school beforehand) |
 | 15 | S20 | M9 | Contact |
 
 Teaching weeks 16 and 17 are the assessment window.
 
 ## Attendance
 
-Attend at least 16 of 20 sessions (80%). Practical sessions missed require a documented
-make-up.
+Attend at least 16 of 20 sessions (80%), in class or live online. Practical sessions missed
+require a documented make-up. Watching a recording does not count as attendance.
 
 ## Assessment
 
@@ -88,17 +90,17 @@ See [assessment/](assessment/).
 
 ## Repository layout
 
-Published as the candidate portal at https://ncit-e.teach.lk (GitHub Pages, Jekyll).
+Published as the **NCIT-E Coursebook**, the candidate site, at https://ncit-e.teach.lk (GitHub Pages, Jekyll). Name ruled by the owner on 2 December 2026; the teacher account at my.teach.lk is the separate "My teach.lk portal".
 
 | Path | Holds |
 |---|---|
-| `index.html` | Portal home page: units and sessions in the fixed delivery order |
+| `index.html` | Coursebook home page: units and sessions in the fixed delivery order |
 | `sessions/sNN/` | One folder per session: notes, activities and independent study, once released |
 | `_data/programme.yml` | Units, sessions and learning outcomes: the single source for the home page and navigation |
 | `_data/glossary/sNN.yml` | Words first taught in each session |
 | `assessment/` | Assessment overview; briefs and rubrics once issued |
-| `units/M1/` to `units/M9/` | Unit summaries (repository only, not part of the portal) |
-| `_layouts/`, `_includes/`, `assets/` | Portal look and feel |
+| `units/M1/` to `units/M9/` | Unit summaries (repository only, not part of the Coursebook) |
+| `_layouts/`, `_includes/`, `assets/` | Coursebook look and feel |
 
 ## Licence
 

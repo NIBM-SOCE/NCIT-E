@@ -1,7 +1,8 @@
-# NCIT-E candidate portal - GitHub Pages (Jekyll 3.10 on Pages).
+# NCIT-E Coursebook (ncit-e.teach.lk), the candidate site - GitHub Pages (Jekyll 3.10 on Pages).
 # Layout and look follow the NIBM SOCE courseware portals. Keep this file stable.
 title: "NIBM Certified ICT Teacher: Essentials"
 short_title: "NCIT-E"
+brand: "NCIT-E Coursebook"   # name of this site; owner ruling W-25, 2 December 2026
 code: "NCIT-E"
 institution: "National Institute of Business Management"
 school: "School of Computing & Engineering"
@@ -9,7 +10,7 @@ director: "Niranga Dharmaratna"
 director_role: "Programme Course Director"
 director_email: "niranga@nibm.lk"
 focus: "Teaching ICT well, from Grade 6 to Advanced Level, in the classrooms you actually teach in."
-description: "Candidate portal for NCIT-E, the Essentials level of the NIBM Certified ICT Teacher programme: session notes, activities and independent study for each unit."
+description: "The NCIT-E Coursebook: session notes, slides, activities and independent study for each unit of the NIBM Certified ICT Teacher: Essentials."
 url: "https://ncit-e.teach.lk"
 baseurl: ""
 lang: en-GB

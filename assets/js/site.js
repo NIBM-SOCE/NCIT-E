@@ -1,4 +1,4 @@
-/* NCIT-E candidate portal. MIT licence.
+/* NCIT-E Coursebook (ncit-e.teach.lk). MIT licence.
    Everything here is progressive enhancement: with script off, every answer is still readable.
    Nothing leaves the device. Progress is a personal record and never gates any content. */
 (function () {

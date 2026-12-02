@@ -1,9 +1,9 @@
 # M1: Orientation & the ICT Teacher's Role
 
-**Version:** v0.1 · **Date:** 26 November 2026  
+**Version:** v0.2 · **Date:** 2 December 2026  
 **Status:** Draft  
 **Owner:** Programme Lead  
-**Source:** NCIT KT Kit v3.4
+**Source:** NCIT KT Kit v4.0
 
 ## Hours
 

@@ -2,17 +2,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- if page.session_code -%}{%- assign s = site.data.programme.sessions | where: "code", page.session_code | first -%}{%- assign su = site.data.programme.units | where: "code", s.unit | first -%}{%- endif -%}
 {%- capture ptitle -%}{%- if s -%}Session {{ s.n }}: {{ s.title }}{%- elsif page.title -%}{{ page.title }}{%- else -%}{{ site.title }}{%- endif -%}{%- endcapture -%}
-{%- capture fulltitle -%}{%- if page.url == "/" -%}{{ site.title }} ({{ site.code }}) | {{ site.institution }}{%- else -%}{{ ptitle }} | {{ site.title }}{%- endif -%}{%- endcapture -%}
+{%- capture fulltitle -%}{%- if page.url == "/" -%}{{ site.brand }} | {{ site.title }}{%- else -%}{{ ptitle }} | {{ site.brand }}{%- endif -%}{%- endcapture -%}
 {%- assign pdesc = page.description | default: site.description | strip_html | strip_newlines | strip -%}
 {%- assign canon = page.url | replace: "index.html", "" | absolute_url -%}
 {%- assign ogimg = page.og_image | default: "/assets/img/og/home.png" -%}
-{%- capture ogalt -%}{%- if page.og_image -%}{{ ptitle }}, {{ site.title }}{%- else -%}{{ site.title }}: a teacher at a chalkboard in a Sri Lankan classroom{%- endif -%}{%- endcapture -%}
+{%- capture ogalt -%}{%- if page.og_image -%}{{ ptitle }}, {{ site.brand }}{%- else -%}{{ site.brand }}: a teacher at a chalkboard in a Sri Lankan classroom{%- endif -%}{%- endcapture -%}
 <title>{{ fulltitle }}</title>
 <meta name="description" content="{{ pdesc | escape }}">
 <link rel="canonical" href="{{ canon }}">
 <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1{% endif %}">
 <meta name="author" content="{{ site.institution }}, {{ site.school }}">
-<meta name="application-name" content="{{ site.title }}">
+<meta name="application-name" content="{{ site.brand }}">
 <meta name="theme-color" content="#FFFDEE">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
@@ -21,7 +21,7 @@
 <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
 <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | relative_url }}">
 <meta property="og:type" content="{% if page.url == '/' %}website{% else %}article{% endif %}">
-<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:site_name" content="{{ site.brand }}">
 <meta property="og:title" content="{{ ptitle | escape }}">
 <meta property="og:description" content="{{ pdesc | escape }}">
 <meta property="og:url" content="{{ canon }}">
@@ -59,7 +59,7 @@
       "@type": "WebSite",
       "@id": "{{ root }}#website",
       "url": "{{ root }}",
-      "name": {{ site.title | jsonify }},
+      "name": {{ site.brand | jsonify }},
       "alternateName": {{ site.code | jsonify }},
       "description": {{ site.description | jsonify }},
       "inLanguage": "en-GB",
@@ -78,7 +78,7 @@
       "educationalCredentialAwarded": {{ site.title | jsonify }},
       "numberOfCredits": 3,
       "timeRequired": "PT150H",
-      "hasCourseInstance": { "@type": "CourseInstance", "courseMode": ["Onsite", "Online"], "courseWorkload": "PT60H", "location": { "@type": "Place", "name": "National Institute of Business Management, Colombo" } },
+      "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "Blended", "courseWorkload": "PT60H", "location": { "@type": "Place", "name": "National Institute of Business Management, Colombo" } },
       "audience": { "@type": "EducationalAudience", "educationalRole": "teacher" },
       "teaches": ["Teaching ICT from Grade 6 to Advanced Level", "Finding and changing learners' misconceptions", "Teaching ICT with few or no devices", "Universal Design for Learning", "Lesson planning and assessment for ICT"]
     },

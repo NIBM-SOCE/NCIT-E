@@ -1,9 +1,9 @@
 # M9: Lesson Design, Assessment & the ICT Learning Environment
 
-**Version:** v0.1 · **Date:** 26 November 2026  
+**Version:** v0.2 · **Date:** 2 December 2026  
 **Status:** Draft  
 **Owner:** Programme Lead  
-**Source:** NCIT KT Kit v3.4
+**Source:** NCIT KT Kit v4.0
 
 ## Hours
 
@@ -18,12 +18,12 @@ Notional hours are guided hours (contact plus practical) plus independent study.
 | Session | Teaching week | Type |
 |---|---|---|
 | S18 | 14 | Contact |
-| S19 | 14 | Practical: ICT learning environment observation |
+| S19 | 14 | Practical: ICT learning environment debrief |
 | S20 | 15 | Contact |
 
 ## Practical session
 
-ICT learning environment observation, S19. Observes the environment, not a lesson. Practical hours are part of this unit, not a separate block.
+ICT learning environment debrief, S19. Before it, as part of this unit's independent study, you observe the ICT learning environment of your own school with the observation protocol. If you are not teaching now, you get an assigned school or a case pack. The observation looks at the environment, not at a lesson. Practical hours are part of this unit, not a separate block.
 
 ## Content note
 

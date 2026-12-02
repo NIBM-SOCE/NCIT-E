@@ -2,9 +2,9 @@
 <header class="site-header{% unless page.url == '/' %} art{% endunless %}">
   <div class="{% if page.wide %}wrap-wide{% else %}wrap{% endif %}">
     {%- if page.url == "/" %}
-    <p class="eyebrow">{{ site.institution }} | {{ site.school }}</p>
+    <p class="eyebrow">{{ site.brand }} | {{ site.institution }} | {{ site.school }}</p>
     {%- else %}
-    <p class="eyebrow"><a href="{{ '/' | relative_url }}">{{ site.code }} | {{ site.title }}</a></p>
+    <p class="eyebrow"><a href="{{ '/' | relative_url }}">{{ site.brand }} | {{ site.title }}</a></p>
     {%- endif %}
     {%- if s %}
     <h1><span>Session {{ s.n }}:</span> <span class="em">{{ s.title }}</span></h1>
@@ -17,7 +17,7 @@
         <p class="sub focus">{{ site.focus }}</p>
       </div>
       <figure class="qr">
-        <img src="{{ '/assets/img/portal-qr.svg' | relative_url }}" width="128" height="128" alt="QR code that opens this portal">
+        <img src="{{ '/assets/img/portal-qr.svg' | relative_url }}" width="128" height="128" alt="QR code that opens the NCIT-E Coursebook">
         <figcaption>Scan to open</figcaption>
       </figure>
     </div>

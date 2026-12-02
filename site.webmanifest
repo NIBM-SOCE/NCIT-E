@@ -1,7 +1,7 @@
 {
-  "name": "NIBM Certified ICT Teacher: Essentials",
-  "short_name": "NCIT-E portal",
-  "description": "Candidate portal: session notes, slides, demonstrations and independent study.",
+  "name": "NCIT-E Coursebook",
+  "short_name": "Coursebook",
+  "description": "The NCIT-E Coursebook: session notes, slides, demonstrations and independent study for the NIBM Certified ICT Teacher: Essentials.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
