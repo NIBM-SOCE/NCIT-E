@@ -1,1 +1,1 @@
-{%- for n in include.ilos -%}{%- assign i = site.data.programme.ilos | where: "n", n | first -%}<span class="badge ilo{{ n }}" title="Programme learning outcome {{ n }}: {{ i.text | escape }}">Outcome {{ n }}</span> {% endfor -%}
+{%- for n in include.ilos -%}{%- assign i = site.data.programme.ilos | where: "n", n | first -%}<a class="badge ilo{{ n }}" href="{{ '/#po-' | append: n | relative_url }}" title="Programme outcome {{ n }}: {{ i.text | escape }}">Outcome {{ n }}</a> {% endfor -%}

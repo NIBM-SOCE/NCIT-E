@@ -201,7 +201,7 @@ More diagnostic questions from other bands:
 | Band and syllabus version | Misconception | Diagnostic question | The answer that shows the misconception |
 |---|---|---|---|
 | Ordinary Level Grade 10, levels 3.1 to 3.3 (number systems), syllabus implemented from 2015 | A binary number is read like a decimal number | "Which is larger: the binary number 100, or the decimal number 5?" | "The binary number 100." (It is 4.) |
-| Ordinary Level Grade 11, level 12.1, syllabus implemented from 2016 | Wi-Fi and the Internet are the same thing | "The Wi-Fi bars are full, but no website loads. What is happening?" | "The phone is broken" or "the website is broken". The learner does not think of the connection beyond the router |
+| Ordinary Level Grade 11, level 12.1, syllabus implemented from 2016 | Wi-Fi and the Internet are the same thing | "The cable from the router to the wall is pulled out. The router stays on. What do the Wi-Fi bars on your phone show?" | "No bars." (The bars stay full: the phone still reaches the router. Only the Internet beyond it is gone.) |
 | Grade 8. Grades 6 to 9 material, 2018 | An instruction outside a loop keeps watching | "This sprite has 'if touching edge, bounce' **before** a 'forever' loop that moves it. What does the sprite do at the edge?" | "It bounces." (The check ran once, at the start. The sprite moves to the edge and stays there.) |
 | Advanced Level, 2017 syllabus | Assignment links two names | "a = 5, then b = a, then a = 7. What is b?" | "7" |
 

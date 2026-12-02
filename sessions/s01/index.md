@@ -314,3 +314,11 @@ Six notional hours, to complete before Session 2. Your tutor will tell you how t
 | Task 2: Version check | 2 | 1 | For one grade you teach, answer the three version-check questions from section 4 for your own school. Record any mismatch between syllabus, textbook and past papers |
 | Task 3: Baseline profile | 3 | 3 | Complete the profile in section 6 with a rating and evidence for every strand. Name two development priorities and the units that address them |
 | | | **6** | |
+
+**A model entry for Task 1.** One topic, set out the way each of your three should be:
+
+| Topic | Grade where it sits | The topic before it | The topic it leads to | Syllabus version |
+|---|---|---|---|---|
+| Selection: choosing between actions with a condition (competency level 10.6) | Grade 11 | Operators (competency level 10.5) | Basic iteration: repeating actions (competency level 10.7) | National Institute of Education G.C.E. Ordinary Level ICT syllabus, Grade 11, implemented from 2016 |
+
+Use your own band's syllabus document for your three topics. If your band has no level numbers, name the unit or chapter instead.

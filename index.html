@@ -39,7 +39,15 @@ description: "The NCIT-E Coursebook: session notes, slides, activities and indep
   <div class="timeline">{% include timeline.svg %}</div>
   <p class="small-note">Point at a unit or session for its full name. Select it to go to that unit below.</p>
 
-  <h2 class="section-title">Units, sessions and slides</h2>
+  <h2 class="section-title" id="programme-outcomes">What you will be able to do: the six programme outcomes</h2>
+  <p>Every session builds towards one or more of these. Its page shows which, as coloured badges.</p>
+  <ol class="po-list">
+    {%- for i in site.data.programme.ilos %}
+    <li id="po-{{ i.n }}"><span class="badge ilo{{ i.n }}">Outcome {{ i.n }}</span> {{ i.text }}</li>
+    {%- endfor %}
+  </ol>
+
+  <h2 class="section-title" id="units">Units, sessions and slides</h2>
 
   {%- if site.data.programme.opening_slides %}
   <div class="opening">

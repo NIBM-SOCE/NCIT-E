@@ -3,7 +3,7 @@ og_image: /assets/img/og/s04.png
 session_code: S04
 description: "A practical workshop: Universal Design for Learning in three principles, a barrier audit of a real lesson plan, and changes to your own plan with no added devices and no added cost."
 outcomes:
-  - "Revise an ICT lesson plan against the three Universal Design for Learning (UDL) principles, given the plan and a set of learner profile cards, so that each principle is met by at least one named change and at least two barriers named on the cards are removed."
+  - "Revise an ICT lesson plan against the three Universal Design for Learning (UDL) principles, given the plan and a set of learner profile cards, so that each principle is met by at least one named change and at least two barriers named on the cards or the accessibility checklist are removed."
 before:
   - "One lesson plan from your own teaching: on paper in class, or as a file if you join online"
   - "If you join online: the workshop files from the Session 4 section of Moodle (the audit lesson plan, the learner cards, the audit sheet and the checklist below)"
