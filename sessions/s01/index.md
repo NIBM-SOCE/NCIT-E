@@ -76,7 +76,7 @@ The comparison breaks in two places. A driving instructor's content hardly chang
 </div>
 
 <div class="box task" markdown="1">
-Think of one ICT concept your learners got wrong even after you explained it clearly. Write down **what they seemed to believe**, not what they got wrong. Keep it: you will need it in Unit M2.
+Think of one ICT concept your learners got wrong even after you explained it clearly. Write down **what they seemed to believe**, not what they got wrong. Keep it: you will need it in Session 2, the start of Unit M2: How People Learn Computing.
 </div>
 
 ## 3. The national ICT pathway
@@ -121,6 +121,11 @@ This is the position the programme records for each band:
 
 The rule that follows is simple: **always name the {% include term.html t="syllabus-version" %}.** "The current Ordinary Level syllabus" does not tell anyone which document you mean. In a transition, a lesson built from it can mix content from an older version with content from a revision that is not yet taught.
 
+| | A reference without a version | A reference with its version |
+|---|---|---|
+| In a lesson plan | "As per the current Ordinary Level syllabus" | "National Institute of Education G.C.E. Ordinary Level ICT syllabus, Grade 10, implemented from 2015" |
+| What a colleague can do with it | Guess which document you meant | Open the same document and check the plan against it |
+
 <div class="box key" markdown="1">
 **The version check.** Before you plan a lesson, answer three questions:
 
@@ -134,6 +139,14 @@ The rule that follows is simple: **always name the {% include term.html t="sylla
 - **"The textbook is the syllabus."** A textbook follows a syllabus version. If the version changed and the textbook did not, they disagree.
 - **"All grades change at once."** The reform is progressive by grade, so Grade 10 and Grade 12 can be on different versions in the same year.
 </div>
+
+**A worked scenario.** A Grade 11 teacher is given a set of notes marked "new syllabus" by a colleague, and plans next term's lessons from them.
+
+- **The risk.** No source confirms a revised Ordinary Level syllabus in use. The notes may follow a version that is not in force, so the lessons may not match what the class is examined on.
+- **Stable and changing.** Grades 6 to 9 and Advanced Level are stable for now. Ordinary Level is the band where a new version is expected.
+- **The check.** Before planning, ask the school or the zonal office which version this Grade 11 class is examined on. Then compare the notes with that document: here, the syllabus implemented from 2016.
+
+Every planning scenario in this session is answered in the same three parts: the risk, the stable and the changing band, and the check.
 
 <div class="demo-card" markdown="0"><span class="demo-id">DEMO 1</span><div><p class="demo-title"><a href="demos/s01-d1-pathway-versions.html">Where a grade sits, and which syllabus it uses</a></p><p class="demo-teaches">Pick a grade you teach: its stage, what comes before and after, the version on record, and the version check for your own class.</p></div></div>
 
@@ -160,7 +173,7 @@ NCIT-E is **3 credits on the Sri Lanka Qualifications Framework (150 notional ho
 
 <figure class="diagram" markdown="0"><img src="img/hours.svg" alt="A bar of 150 notional hours: 45 contact and 15 practical make 60 guided hours, and 90 hours are independent study." loading="lazy"><figcaption>Where the 150 notional hours go.</figcaption></figure>
 
-So most of the work happens between sessions. Averaged over 15 teaching weeks, independent study is about six hours a week. Some units ask for more: M2, which starts next week, carries 15. Plan your week around it now, not after the first deadline.
+So most of the work happens between sessions. Averaged over 15 teaching weeks, independent study is about six hours a week. Some weeks ask for more. Unit M2, How People Learn Computing, starts next week and carries 15 hours: 8 before Session 3, and 7 more by the end of teaching week 4. Plan your week around it now, not after the first deadline.
 
 ### Sessions
 
@@ -183,11 +196,11 @@ Attend at least 16 of 20 sessions (80%), in class or live online. Practical sess
 
 Watching a recording does not count as attendance.
 
-The second sentence is there because three of the practical sessions, the accessibility workshop and the two lab sessions, teach content that appears nowhere else in the programme.
+The make-up rule is there because three of the practical sessions, the accessibility workshop and the two lab sessions, teach content that appears nowhere else in the programme.
 
 ### How the units are written
 
-The content units, M3 to M8, all follow the same six parts, so you always know where to look:
+The six content units, Units M3 to M8 (hardware, software, networks, data, programming and digital safety), all follow the same six parts, so you always know where to look:
 
 | Part | What it gives you |
 |---|---|
@@ -230,7 +243,7 @@ Every NCIT level is built on the same six {% include term.html t="strand" text="
 
 <figure class="diagram" markdown="0"><img src="img/strands.svg" alt="Notional hours by strand: S1 5, S2 11, S3 65, S4 48, S5 13, S6 8." loading="lazy"><figcaption>Notional hours by strand, 150 in total.</figcaption></figure>
 
-S3 is the largest strand by design: NCIT-E is 43% pedagogy, 32% ICT content, and 25% policy, assessment, safeguarding and professional practice.
+Pedagogy & Learning Design (S3) is the largest strand by design: NCIT-E is 43% pedagogy, 32% ICT content, and 25% policy, assessment, safeguarding and professional practice.
 
 ### Your baseline practice profile
 
@@ -282,7 +295,7 @@ To pass you need 60% overall, with no component below 50%. Full details are on t
 
 ## 8. Today's session
 
-| Part | What we do | Outcome |
+| Part | What we do | Session outcome |
 |---|---|---|
 | 1 | Welcome. What NCIT-E certifies, and why teaching ICT is its own job (sections 1 and 2) | 3 |
 | 2 | Pathway mapping: place a topic from your syllabus document in the national pathway (section 3) | 1 |
@@ -295,7 +308,7 @@ To pass you need 60% overall, with no component below 50%. Full details are on t
 
 Six notional hours, to complete before Session 2. Your tutor will tell you how to submit.
 
-| Task | Outcome | Notional hours | What to do |
+| Task | Session outcome | Notional hours | What to do |
 |---|---|---|---|
 | Task 1: Pathway map | 1 | 2 | Choose three topics you teach. For each, using the syllabus document for your band: the grade where it sits, the topic that comes before it, the topic it leads to, and the syllabus version with its year. No unversioned references |
 | Task 2: Version check | 2 | 1 | For one grade you teach, answer the three version-check questions from section 4 for your own school. Record any mismatch between syllabus, textbook and past papers |

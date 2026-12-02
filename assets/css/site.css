@@ -198,7 +198,8 @@ details.answer>summary{cursor:pointer;font-weight:700;color:var(--petrol);paddin
   .site-header{background:#fff;color:#000;border-bottom:2px solid #000;padding:.5rem 0}
   .site-header .eyebrow,.site-header .eyebrow a,.site-header p.sub{color:#333}
   .site-header p.sub.focus,.qr figcaption{color:#333}
-  .bars,.skip,.progress-box,.pager,.qc-opts,.qc-retry,.quicklinks{display:none!important}
+  .bars,.skip,.progress-box,.pager,.qc-retry,.quicklinks{display:none!important}
+  .qc-opts button{border:0;background:none;padding:.1rem 0;font-weight:400}
   .qc-why,.js .qc-why{display:block!important}.no-js-answer,.js .no-js-answer{display:inline!important}
   .term .term-def{display:none}
   a{color:#000;text-decoration:underline}
@@ -376,3 +377,20 @@ abbr[title]{text-decoration:underline dotted;text-underline-offset:.18em;cursor:
 .foot-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;list-style:none;padding:0;margin:0 0 .8rem}
 .foot-nav a{font-weight:700}
 @media (prefers-reduced-motion:reduce){.glance a{transition:none}}
+
+/* ===== Audit A-1 (Units M1 and M2), 2 December 2026 ===== */
+/* Quick checks: every option carries its letter, on screen and on paper, so that "Answer: (b)" can be read
+   and online candidates can answer by letter in the chat. */
+.qc-opts{counter-reset:qc}
+.qc-opts li{counter-increment:qc;display:grid;grid-template-columns:1.5rem 1fr;align-items:center;gap:.3rem}
+.qc-opts li::before{content:counter(qc,lower-alpha);font-weight:800;color:var(--maroon);text-align:center}
+.meta-label{font-weight:600;color:var(--stone)}
+/* Phones: a diagram keeps a readable size and scrolls sideways; wide tables keep readable columns. */
+@media (max-width:40rem){
+  figure.diagram{overflow-x:auto}
+  figure.diagram img{width:36rem;max-width:none}
+  figure.diagram figcaption{position:sticky;left:0;max-width:calc(100vw - 3.5rem)}
+  figure.diagram figcaption::after{content:" Swipe sideways to see the whole diagram."}
+  .prose table:has(th:nth-child(4)) th,.prose table:has(th:nth-child(4)) td{min-width:9.5rem}
+}
+@media print{figure.diagram img{width:100%}}

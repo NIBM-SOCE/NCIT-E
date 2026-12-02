@@ -21,4 +21,4 @@ Notional hours are guided hours (contact plus practical) plus independent study.
 
 ## Materials
 
-Not yet released. Materials are posted here once the unit pack has been reviewed and released.
+Session notes, slides (PDF) and activities are in the Coursebook, at `sessions/s01/`. They were issued without review by owner direction and stay provisional until reviewed. The rest of the unit pack is not yet released.
