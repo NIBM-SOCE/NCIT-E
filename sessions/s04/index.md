@@ -41,7 +41,7 @@ In this workshop we describe a {% include term.html t="barrier" %} in the situat
 2. **A barrier points to a change.** "Cannot see the screen from the back" tells you what to change. A label does not.
 
 <div class="box metaphor" markdown="1">
-**The curb cut.** A dropped kerb at a pavement edge was built for wheelchair users. It also helps parents with prams, travellers with cases, and delivery workers. Design for the edges, and the middle benefits too.
+**The dropped kerb.** A dropped kerb is a small ramp where the pavement meets the road. It was built for wheelchair users. It also helps parents with prams, travellers with bags, and delivery workers. Some writers call this the curb-cut effect. Design for the edges, and the middle benefits too.
 </div>
 
 <div class="box breaks" markdown="1">
@@ -52,6 +52,8 @@ In this workshop we describe a {% include term.html t="barrier" %} in the situat
 **"Universal Design for Learning means a different lesson for each learner."** No. Changing a lesson for one learner after planning is differentiation. Universal Design for Learning builds the range of learners into the plan before teaching.
 
 **"Add an accessibility section at the end of the plan."** No. The changes belong inside each stage of the lesson. That is why the audit sheet goes through the lesson stage by stage.
+
+**"Wear a blindfold, to feel what it is like."** No. Pretending to have a disability makes light of real lives, and it teaches nothing about design. Audit the lesson, not the learner.
 </div>
 
 <div class="qc" data-answer="c" markdown="0">
@@ -94,10 +96,11 @@ Each card describes a barrier in the situation, not a diagnosis.
 
 ### The audit sheet
 
-Work through the plan **stage by stage**. For each barrier, fill in one row.
+Work through the plan **stage by stage**. For each barrier, fill in one row. The first row is done as an example.
 
 | Lesson stage | Barrier: what stops a learner | Cards affected | Principle the change serves | The change (no added device, no added cost) |
 |---|---|---|---|---|
+| Practice | Each learner is timed, and the fastest wins a star. Slow control of the mouse and keys is counted as not knowing the steps | C | Action and expression | Remove the timing and the star. Learners work in pairs: one says each step, the other does it |
 | | | | | |
 
 ### The checklist
@@ -109,7 +112,7 @@ Use it on any ICT lesson plan or resource. Tick, or write the change you will ma
 - Every instruction is given in two modes: spoken and written (board, card or sheet)
 - The speaker faces the class when giving instructions
 - Demonstrations can be seen from every seat, or are repeated close up in small groups
-- Printed text for learners is at least 14 point, in a plain typeface, with space between items
+- Printed text for learners is at least 14 point, and larger for a learner who needs it, in a plain typeface, with space between items
 - Meaning never depends on colour alone
 - Images in digital resources have alternative text, and documents use heading styles
 - Key terms are shown, with a picture or an example, in the language the class is taught in
@@ -136,7 +139,7 @@ The session runs in class at NIBM and live on Microsoft Teams at the same time. 
 | Part | What we do | If you join online |
 |---|---|---|
 | 1 | Who did the last lesson miss? Write one learner from your own class whom a recent lesson did not reach, described by the barrier (section 2) | Type it in the Teams chat. The tutor adds it to the board |
-| 2 | The three principles, the curb cut and where it breaks (sections 1 and 2) | Watch the board on camera |
+| 2 | The three principles, the dropped kerb and where it breaks (sections 1 and 2) | Watch the board on camera |
 | 3 | Barrier audit: groups audit the Grade 7 plan with two learner cards each (section 3) | Work in a breakout room, on the files from Moodle |
 | | Break | |
 | 4 | Redesign: change the plan, and tag each change to its principle and the barrier it removes | The same, in your breakout room |

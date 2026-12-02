@@ -14,7 +14,7 @@ before:
 
 In Session 2 you learned to find the model a learner holds. This session is about the next step: **teaching so that the right model forms in the first place**. It gives you four tools. Each one works with chalk and paper, and each one needs the ideas from Session 2.
 
-1. **The PRIMM steps**: learners read and predict code before they write it.
+1. **The PRIMM steps**: learners read and predict code before they write it. With them comes the **semantic wave**, the shape of a good explanation.
 2. **Unplugged activities**: computing ideas taught with chalk, paper and learners.
 3. **Taking turns**: a plan for 40 learners and five devices.
 4. **Analogies with their breaking points**: a comparison, and the place where it stops working.
@@ -25,7 +25,7 @@ In Session 2 you learned to find the model a learner holds. This session is abou
 
 ## 1. The PRIMM steps: read code before you write it
 
-Many programming lessons start with a blank screen: "Write a program that..." A beginner has no model yet, so they copy, guess, or stop. {% include term.html t="primm" text="PRIMM" %} starts the other way round. Learners **read** working code and **predict** what it does before they write anything. The method comes from computing education research by Sentance, Waite and Kallia. Its name is made from the first letters of its five steps.
+Many programming lessons start with a blank screen: "Write a program that..." A beginner has no model yet, so they copy, guess, or stop. {% include term.html t="primm" text="PRIMM" %} starts the other way round. Learners **read** working code and **predict** what it does before they write anything. The method comes from computing education research by Sentance, Waite and Kallia. Its name is made from the first letters of its five steps. Some writers call the steps stages.
 
 <figure class="diagram" markdown="0"><img src="img/primm.svg" alt="Five steps in order: Predict (read the code and say what it will do, without running it), Run (compare the result with the prediction), Investigate (trace it, change one value, explain each line), Modify (change it to do something a little different), Make (write a new program with the same idea)." loading="lazy"><figcaption>The five PRIMM steps, always in this order.</figcaption></figure>
 
@@ -75,7 +75,9 @@ A good explanation moves. It goes down to a concrete example, back up to the gen
 **Low and flat.** All examples: one loop, then another loop, then another. Learners can copy each one but never see the general idea, so a new case defeats them.
 </div>
 
-Look back at the PRIMM sequence above. "Predict" and "Run" are low: one program, one value. "Investigate" starts to rise: what does `total = total + i` do on **every** pass? "Make" goes down again, to a new case. Where your explanation gets stuck, it is usually because it stayed high or stayed low for too long.
+**A wave, for the same idea.** "Iteration means doing the same steps again and again" (the idea). "Look at this loop. It adds 1, then 2, then 3, then 4" (an example, worked through). "So a loop repeats its block once for each value of the counter" (the general rule). "This new loop counts down from 10. What does it print?" (a new example). The explanation went down, up, and down again.
+
+Look back at the PRIMM sequence above. "Predict" and "Run" are low: one program, one value. "Investigate" starts to rise: what does `total = total + i` do on **every** pass? "Modify" and "Make" go down again: a changed program, then a new one. Where your explanation gets stuck, it is usually because it stayed high or stayed low for too long.
 
 <div class="box task" markdown="1">
 Take one explanation you give in your own teaching. Draw it as a line: where does it go down to an example, and where does it go up to the idea? Mark the point where learners usually get lost. This is part of Task 4 (section 7).
@@ -90,7 +92,7 @@ Every unplugged activity also leaves something out. So every one you design stat
 | Activity | How it works | It teaches | It cannot show |
 |---|---|---|---|
 | Binary cards. Ordinary Level Grade 10, levels 3.1 to 3.3 (number systems), syllabus implemented from 2015 | Five cards with 1, 2, 4, 8 and 16 dots, face up or face down, make every number from 0 to 31 | Place value in base 2, and why each place doubles | How hardware really stores a bit |
-| Chalk sorting network | Six learners with number cards walk along chalk lines on the floor. Where two lines meet, the two learners compare and swap | That a fixed set of comparisons can put any order of numbers into order | That most programs compare one pair at a time, one after another |
+| Chalk sorting network. Any band: it is not tied to one syllabus level | Six learners with number cards walk along chalk lines on the floor. Where two lines meet, the two learners compare and swap | That a fixed set of comparisons can put any order of numbers into order | That most programs compare one pair at a time, one after another |
 | Packet Post. Advanced Level, 2017 syllabus; Ordinary Level Grade 11, competency 12 (the Internet), syllabus implemented from 2016 | A message is cut into numbered slips. Classmates pass the slips across the room by different routes. The receiver puts them back in order | Messages travel in numbered pieces, by different routes, and are put back together | The speed and the size of a real network |
 
 <div class="box key" markdown="1">
@@ -111,22 +113,21 @@ Many classes have more learners than devices. Taking turns, or {% include term.h
 |---|---|---|
 | Round 1, 15 minutes | At the devices, in roles: driver, navigator, checker, recorder | A task without devices, with the same purpose |
 | Round 2, 15 minutes | A task without devices, with the same purpose | At the devices, in roles |
-| Roles | Change roles about every 4 minutes | Each learner drives once in each round |
 
-So each learner has 15 minutes at a device, and drives (uses the keyboard and mouse) for about 4 of them. The **driver** types. The **navigator** says what to do next. The **checker** compares the result with the prediction. The **recorder** writes down what happened.
+So each group has one 15-minute round at a device. Inside that round the four roles change about every 4 minutes, so each learner drives (uses the keyboard and mouse) once, for about 4 minutes. The **driver** types. The **navigator** says what to do next. The **checker** compares the result with the prediction. The **recorder** writes down what happened.
 
 <div class="box mixups" markdown="1">
 **"The others can copy notes while they wait."** That is busy work. The task without devices must have the **same learning purpose**. If the device task is to build a spreadsheet formula, the task without devices is to predict, on paper, what the formula gives for three rows, and then check those predictions in round 2.
 </div>
 
-<div class="qc" data-answer="b" markdown="0">
-  <p class="qc-q">A class of 36 learners has 3 working laptops and a 40-minute lesson. You use groups of 4 and spend 10 minutes on the opening. How many rounds at the laptops does each group need?</p>
+<div class="qc" data-answer="a" markdown="0">
+  <p class="qc-q">A class of 48 learners has 4 working computers and a 40-minute lesson. You use groups of 4 and spend 4 minutes on the opening. How many rounds does the class need, so that every group has one turn at a computer?</p>
   <ul class="qc-opts">
-    <li data-key="a">One round, with all groups at the laptops together</li>
-    <li data-key="b">Three rounds of 10 minutes: 9 groups, 3 at a time</li>
-    <li data-key="c">Nine rounds, one group at a time</li>
+    <li data-key="a">Three rounds of 12 minutes: 12 groups, 4 at a time</li>
+    <li data-key="b">One round, with all groups at the computers together</li>
+    <li data-key="c">Twelve rounds, one group at a time</li>
   </ul>
-  <div class="qc-why"><p>Answer: (b). 36 learners make 9 groups of 4. Three laptops take 3 groups at a time, so 3 rounds are needed. 30 minutes remain after the opening, so each round is 10 minutes, and each learner drives for about 2 to 3 minutes. State that time in your plan.</p></div>
+  <div class="qc-why"><p>Answer: (a). 48 learners make 12 groups of 4. Four computers take 4 groups at a time, so the class needs 3 rounds. 36 minutes remain after the opening, so each round is 12 minutes. Inside its round, each learner drives for about 3 minutes. In the other two rounds, the group does tasks without devices. State these times in your plan.</p></div>
 </div>
 
 ## 5. Analogies and where they break
@@ -161,7 +162,7 @@ A bridge has an end, and so does an analogy. Learners who keep walking after the
 
 The session runs in class at NIBM and live on Microsoft Teams at the same time. Unplugged activities are shown on camera.
 
-| Part | What we do | Outcome | If you join online |
+| Part | What we do | Session outcome | If you join online |
 |---|---|---|---|
 | 1 | Recall: predict the misconception answer for three diagnostic questions from the Session 2 forum | | Type your predictions in the Teams chat |
 | 2 | The PRIMM steps as learners, then map the explanation as a semantic wave (sections 1 and 2) | 1 | Predict in the chat before the run. Trace on paper if you cannot run code |
@@ -175,7 +176,7 @@ The session runs in class at NIBM and live on Microsoft Teams at the same time. 
 
 Seven notional hours. Weeks 3 and 4 each have two sessions, so these four tasks are due at the **end of teaching week 4**. Your tutor posts the reading for Task 4 in the Session 3 section of Moodle.
 
-| Task | Outcome | Notional hours | What to do |
+| Task | Session outcome | Notional hours | What to do |
 |---|---|---|---|
 | Task 4: The PRIMM steps | 1 | 2 | Read the reading on PRIMM and semantic waves (0.5 hours). Write a PRIMM sequence for a code fragment or procedure from your own band, with its syllabus version. Mark at least one point where the explanation goes down to an example and back up to the idea (1.5 hours) |
 | Task 5: Unplugged | 2 | 2 | Design an unplugged activity for an idea from your own band. Give every learner a role, and state what the activity cannot show |

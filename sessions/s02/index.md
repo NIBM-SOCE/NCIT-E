@@ -29,6 +29,8 @@ Look at two models of the same everyday task: saving a document.
 
 Both models explain what the learner sees every day: you open the file, you work, you save. The difference only shows when the model meets **a new case**. Ask: "We uninstall Word. What happens to the homework?" The beginner predicts that the homework is gone. The expert predicts that the file stays, and that another program can open it.
 
+Learners often say "Word" for any program they write in. The model is the same whichever program your school uses, LibreOffice Writer included.
+
 **Beginners model what they see on the surface. Experts model what happens underneath.** That is why an expert can predict a case they have never met.
 
 <div class="box key" markdown="1">
@@ -37,14 +39,14 @@ A model shows itself when it meets a new case. To find out which model a learner
 
 This example sits in Ordinary Level Grade 10, competency level 5.2 (files and folders), in the syllabus implemented from 2015. The same beginner's model appears in Grade 6 to 9 classes and among adults.
 
-<div class="qc" data-answer="b" markdown="0">
+<div class="qc" data-answer="a" markdown="0">
   <p class="qc-q">A Grade 9 learner can save, rename and open files without a mistake. How do you find out which model of files they hold?</p>
   <ul class="qc-opts">
-    <li data-key="a">Ask them to show you the steps for saving again</li>
-    <li data-key="b">Ask them to predict what happens to a file in a case they have not practised</li>
+    <li data-key="a">Ask them to predict what happens to a file in a case they have not practised</li>
+    <li data-key="b">Ask them to show you the steps for saving again</li>
     <li data-key="c">Ask them to define the word "file"</li>
   </ul>
-  <div class="qc-why"><p>Answer: (b). Repeating practised steps and giving a definition can both be done from memory. A prediction in a new case needs a model, so it shows you which model the learner holds.</p></div>
+  <div class="qc-why"><p>Answer: (a). Repeating practised steps (b) and giving a definition (c) can both be done from memory. A prediction in a new case needs a model, so it shows you which model the learner holds.</p></div>
 </div>
 
 ## 2. The notional machine
@@ -76,14 +78,14 @@ You can look at a map, but you cannot look inside a learner's head. You see a le
 Take the learner belief you wrote down in Session 1. Answer the two questions: what model does it show, and which part of the notional machine is missing? If you cannot name the missing part, the belief may be a slip, not a model (section 5).
 </div>
 
-<div class="qc" data-answer="b" markdown="0">
+<div class="qc" data-answer="c" markdown="0">
   <p class="qc-q">An Advanced Level learner writes: "After a = 5, b = a, a = 7, b is 7." Which part of the notional machine is missing?</p>
   <ul class="qc-opts">
     <li data-key="a">That variables must have short names</li>
-    <li data-key="b">That assignment copies the value at that moment, and does not link the two names</li>
-    <li data-key="c">That the computer reads the program from right to left</li>
+    <li data-key="b">That the computer reads the program from right to left</li>
+    <li data-key="c">That assignment copies the value at that moment, and does not link the two names</li>
   </ul>
-  <div class="qc-why"><p>Answer: (b). The learner's model joins a and b, so a later change to a "flows" to b. The missing part is what assignment does: it copies the value 5 into b once. Changing a afterwards does not change b.</p></div>
+  <div class="qc-why"><p>Answer: (c). The learner's model joins a and b, so a later change to a "flows" to b. The missing part is what assignment does: it copies the value 5 into b once. Changing a afterwards does not change b.</p></div>
 </div>
 
 ## 3. Why a clear demonstration still loses learners
@@ -95,6 +97,15 @@ Your learners hold all of that in {% include term.html t="working-memory" %}, th
 <figure class="diagram" markdown="0"><img src="img/working-memory.svg" alt="Four slots of working memory are filled by one step of a fast demonstration: a new menu, a new word, a new shortcut and a new window. The teacher's next sentence and the next step have no room, so the learner loses the thread." loading="lazy"><figcaption>When working memory is full, the next thing you say has nowhere to go.</figcaption></figure>
 
 {% include term.html t="cognitive-load" text="Cognitive load" %} is how much a task asks working memory to hold at once. When the load is more than working memory can hold, the learner loses the thread. They are not lazy and not slow. The demonstration asked too much at once.
+
+**Count the new things in one step.** A teacher shows a Grade 7 class how to save a document, and says in one breath: "Press Control and S, choose Documents in the window, and type a name." For the teacher this is one step. For a beginner it holds four new things:
+
+1. a keyboard shortcut: two keys pressed together;
+2. a new window that opens over the work;
+3. the idea of a folder, here called "Documents";
+4. a file name, and the place to type it.
+
+Four new things fill working memory. The teacher's next sentence has nowhere to go. Section 4 splits this step.
 
 <div class="box mixups" markdown="1">
 **"I explained it clearly, so they should understand."** Experts do not notice the steps they skip. A fluent teacher's "obvious" step can hide three new things. The learner sees only the result.
@@ -118,22 +129,38 @@ In the session you watch a demonstration that is deliberately too fast, and you 
 
 A {% include term.html t="worked-example" %} is a problem solved step by step in front of the learner, with the reason for each step. It works better than a fast demonstration for two reasons. Each step is small, so working memory is not overloaded. And the learner sees the reasons, so they can build a model of the procedure, not only a memory of the clicks.
 
-One worked example is not enough. With {% include term.html t="fading" %}, each new example gives less help, and learners do more of the steps themselves, until they do the whole task.
+One worked example is not enough. With {% include term.html t="fading" %} (also called faded guidance), each new example gives less help, and learners do more of the steps themselves, until they do the whole task.
 
 <figure class="diagram" markdown="0"><img src="img/fading.svg" alt="Three worked examples of the same four-step procedure. In example 1 the teacher does all four steps and explains why. In example 2 the teacher does the first two steps and learners do two. In example 3 the teacher does the first step and learners do three." loading="lazy"><figcaption>The help fades: each example hands more steps to the learners.</figcaption></figure>
 
 **Two rules for a redesign:**
 
 1. **Each step adds no more than one new thing.** If a step brings two new things, split it.
-2. **Learners do more of each new example.** The last example is the learners' own.
+2. **Learners do more of each new example.** After the last example, they do a whole task alone.
 
-Here is a redesign for Ordinary Level Grade 10, competency level 7.6 (relative and absolute references), syllabus implemented from 2015. The task: work out the tax on five prices, using one tax rate held in cell B1.
+**Rule 1, on the step from section 3.** The one overloaded step becomes four small ones. Learners do each step before the next.
+
+| Step | What the teacher says | The one new thing |
+|---|---|---|
+| 1 | "Open the File menu and choose Save." | Where Save is |
+| 2 | "A window opens. It asks two things: where to keep the file, and what to call it." | The save window |
+| 3 | "Choose Documents. That is the folder where the file is kept." | A folder is a place for files |
+| 4 | "Type a name that says what is in the file. Then choose Save." | A file has a name that you choose |
+
+The keyboard shortcut is left out. It is one more new thing, so it waits for a later lesson.
+
+**Both rules, in a redesign for Ordinary Level.** Grade 10, competency level 7.6 (relative and absolute references), syllabus implemented from 2015. Learners can already write a formula and copy it down. The one new idea is the dollar sign. The sheet has prices in A3 to A7 and a tax rate in B1. The tax goes in B3 to B7.
+
+*Before, as a demonstration:* "Click B3, type `=A3*$B$1`, press Enter, and drag it down to B7." It is one sentence, and it works. But the new idea arrives with nothing to show why it is needed, and learners only watch.
+
+*After, as three worked examples with fading help:*
 
 | | What the teacher does | What the learners do |
 |---|---|---|
-| Example 1: price in A3 | Types `=A3*$B$1`, and says why the dollar signs keep B1 fixed when the formula is copied. Copies it down one row and shows that A3 became A4 but $B$1 stayed | Watch, then say what the copied formula will be before it is shown |
-| Example 2: discount rate in B2 | Types the formula for the first row | Add the dollar signs, copy it down, and check one copied cell |
-| Example 3: a new task | Gives the task only | Do every step, then explain to a partner why the dollar signs are where they are |
+| Example 1: tax, with the rate in B1 | Types `=A3*B1` in B3 and copies it down one row. B4 is wrong. Shows why: the copy changed B1 to B2. Adds the dollar signs, `=A3*$B$1`, and says what they do: they keep B1 fixed when the formula is copied. Copies it down again | Predict the result in B4 before each copy |
+| Example 2: discount, with the rate in C1 | Types `=A3*C1` in C3 and copies it down one row | Find what went wrong, add the dollar signs, copy the formula down, and check one copied cell |
+| Example 3: delivery charge, with the rate in D1 | Types the heading only | Do every other step |
+| Then: a new sheet | Gives the task only | Do the whole task. Explain to a partner why the dollar signs are where they are |
 
 The same pattern works without a computer: write the three examples on the board, cover the learners' steps, and let pairs complete them on paper.
 
@@ -200,7 +227,7 @@ In the session: write one diagnostic question for a misconception from your own 
 
 The session runs in class at NIBM and live on Microsoft Teams at the same time. Every activity has a way to take part online.
 
-| Part | What we do | Outcome | If you join online |
+| Part | What we do | Session outcome | If you join online |
 |---|---|---|---|
 | 1 | Opening questions: answer three questions as your learners would (sections 1 and 2) | 1 | Type your three answers in the Teams chat |
 | 2 | Mental models and the notional machine: read three learners' explanations in pairs (sections 1 and 2) | 1 | Pairs work in breakout rooms |
@@ -214,7 +241,7 @@ The session runs in class at NIBM and live on Microsoft Teams at the same time. 
 
 Eight notional hours, to complete before Session 3. Unit M2 has 15 independent study hours in all; the other seven follow Session 3. Your tutor posts the readings in the Session 2 section of Moodle.
 
-| Task | Outcome | Notional hours | What to do |
+| Task | Session outcome | Notional hours | What to do |
 |---|---|---|---|
 | Task 1: Mental models | 1 | 2 | Read the reading on mental models and the notional machine (1 hour). Then analyse four more learner explanations, which your tutor posts: for each, the model the learner holds and the missing part of the notional machine (1 hour). Post your analysis on Moodle |
 | Task 2: Worked examples | 2 | 3 | Read the reading on cognitive load and worked examples (1 hour). Redesign the demonstration you brought as three worked examples with fading help, using the two rules in section 4 (2 hours). Post your redesign on Moodle |

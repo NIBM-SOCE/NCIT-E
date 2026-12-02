@@ -27,4 +27,4 @@ Accessibility and inclusive design (UDL) workshop, S04. Closes M2 so that access
 
 ## Materials
 
-Not yet released. Materials are posted here once the unit pack has been reviewed and released.
+Session notes, slides (PDF) and activities are in the Coursebook, at `sessions/s02/`, `sessions/s03/` and `sessions/s04/`. They were issued without review by owner direction and stay provisional until reviewed. The rest of the unit pack is not yet released.

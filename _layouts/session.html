@@ -5,13 +5,14 @@ layout: default
 {%- assign all = site.data.programme.sessions -%}
 <div class="wrap prose">
   <div class="meta">
+    {%- if s.ilos.size > 0 %}<span class="meta-label">Programme outcomes this session builds:</span>{% endif %}
     {% include ilo-badges.html ilos=s.ilos %}
     {%- if s.feeds.size > 0 %}<span class="feeds">Helps with: {% for f in s.feeds %}{{ site.data.programme.feeds[f] }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif %}
     {%- if s.type == "Practical" %}<span class="tag">Practical session: a missed practical needs a documented make-up</span>{% endif %}
   </div>
 
   {%- if page.outcomes %}
-  <section class="outcomes" aria-labelledby="h-outcomes"><h2 id="h-outcomes">By the end of this session and its independent study you will be able to</h2>
+  <section class="outcomes" aria-labelledby="h-outcomes"><h2 id="h-outcomes">{% if s.type == "Practical" %}By the end of this session you will be able to{% else %}By the end of this session and its independent study you will be able to{% endif %}</h2>
     <ol>{% for o in page.outcomes %}<li>{{ o | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}</ol>
   </section>
   {%- endif %}
