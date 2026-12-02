@@ -35,7 +35,7 @@ Every award should be able to say, in one sentence, what its holders can do. Thi
 
 Read it slowly, because every unit and every assessment comes from it. It makes three claims:
 
-1. **A lesson.** You can plan it, teach it and assess it. Not a whole course: that is the next level, NCIT-A.
+1. **A lesson.** You can plan it, teach it and assess it. Not a whole course: that is the next level, NCIT-A (Associate).
 2. **Without a laboratory.** Most ICT classrooms in Sri Lanka do not have a reliable lab, reliable power, or a device for every learner. A credential that assumed they did would certify something most holders could not use. So every content unit has a version that runs on chalk and paper, one phone, or no power.
 3. **Misconceptions.** You can find out what a learner wrongly believes about an ICT concept, and teach so that the belief changes.
 
@@ -57,11 +57,11 @@ NCIT-E certifies **pedagogical competence**: the ability to teach ICT well. It d
 
 ## 2. Teaching ICT is its own job
 
-Knowing ICT and teaching ICT are different skills. A strong programmer can still lose a Grade 8 class in five minutes, and a strong teacher can still be unsure how a variable works. What a good ICT teacher has is {% include term.html t="pedagogical-content-knowledge" %}: the content, joined to knowledge of how learners come to understand it.
+Knowing ICT and teaching ICT are different skills. A strong programmer can still teach a Grade 8 class in a way the learners cannot follow, and a strong teacher can still be unsure how a variable works. What a good ICT teacher has is {% include term.html t="pedagogical-content-knowledge" %}: the content, joined to knowledge of how learners come to understand it.
 
 Three things make this especially true in ICT.
 
-**Learners arrive with working models, and many are wrong.** Your learners use phones every day, so they do not arrive empty. They arrive with ideas that work for them most of the time: the Wi-Fi bars are the Internet; the file lives inside the program; deleting a sent photo removes it everywhere. These are {% include term.html t="misconception" text="misconceptions" %}: sensible beliefs that predict wrongly. Explaining the right answer again rarely removes them, because the learner fits your explanation into the model they already hold. You need to find the model first.
+**Learners arrive with working models, and many are wrong.** Your learners use phones every day, so they do not arrive empty. They arrive with ideas that work for them most of the time: the Wi-Fi bars are the Internet; the file lives inside the program; deleting a sent photo removes it everywhere. (Session 2 gives a diagnostic question for each of these.) These are {% include term.html t="misconception" text="misconceptions" %}: sensible beliefs that predict wrongly. Explaining the right answer again rarely removes them, because the learner fits your explanation into the model they already hold. You need to find the model first.
 
 **The content keeps moving.** Syllabuses are revised, tools change, and Sri Lanka is now in a reform transition (section 4). A teacher has to know which version they teach against.
 
@@ -73,6 +73,8 @@ Three things make this especially true in ICT.
 
 <div class="box breaks" markdown="1">
 The comparison breaks in two places. A driving instructor's content hardly changes, while ICT content changes with every syllabus revision. And a driving instructor does not need to drive better than a racing driver, while an ICT teacher does need to know the content well: at least one level deeper than they teach, so that an unexpected question does not send them back to the textbook. Pedagogy does not replace content. It is added to it.
+
+**In the session:** each person names one ICT topic they teach, and one question a learner could ask about it that the textbook does not answer. That question is where the comparison stops working.
 </div>
 
 <div class="box task" markdown="1">
@@ -89,7 +91,7 @@ ICT enters the school curriculum at Grade 6 and builds through to Advanced Level
 |---|---|---|---|
 | Foundation | 6 to 9 | Progressive ICT competencies: practical use, computing concepts, programming exposure, Internet and web skills | Curriculum subject; not a G.C.E. subject |
 | G.C.E. Ordinary Level | 10 to 11 | Computer systems, data representation, logic, operating systems, productivity tools, databases, programming | Formal G.C.E. Ordinary Level subject |
-| G.C.E. Advanced Level | 12 to 13 | Architecture, data representation, digital logic, operating systems, networking, systems analysis and design, databases, programming, web, IoT, project work | Advanced subject with a G.C.E. Advanced Level examination |
+| G.C.E. Advanced Level | 12 to 13 | Architecture, data representation, digital logic, operating systems, networking, systems analysis and design, databases, programming, web, the Internet of Things, project work | Advanced subject with a G.C.E. Advanced Level examination |
 
 Alongside Advanced Level ICT there is **General Information Technology**, introduced at Grade 12 in 2002 with national examinations from 2005. It is taken by Advanced Level students who are not taking ICT. It is a high-volume subject and is often assigned to whichever teacher is available.
 
@@ -148,6 +150,16 @@ The rule that follows is simple: **always name the {% include term.html t="sylla
 
 Every planning scenario in this session is answered in the same three parts: the risk, the stable and the changing band, and the check.
 
+**The five planning cards.** In the session you work through these, in a group. Use the same three parts for each.
+
+| Card | The situation |
+|---|---|
+| 1. Grade 8 | A teacher plans from the 2018 teacher's guide and the school textbook |
+| 2. Grade 10 | A teacher plans next term from a newly published Grade 10 document |
+| 3. Grade 12 ICT | A teacher sets revision from past papers from many years ago |
+| 4. Scheme of work | A scheme of work says "as per the current syllabus" on every page |
+| 5. General Information Technology | A teacher is given a Grade 12 class at short notice, and uses an Advanced Level ICT textbook |
+
 <div class="demo-card" markdown="0"><span class="demo-id">DEMO 1</span><div><p class="demo-title"><a href="demos/s01-d1-pathway-versions.html">Where a grade sits, and which syllabus it uses</a></p><p class="demo-teaches">Pick a grade you teach: its stage, what comes before and after, the version on record, and the version check for your own class.</p></div></div>
 
 This programme follows the same rule. Every unit states the syllabus version it was written against. For Ordinary Level, the units use the latest version the programme holds: the National Institute of Education syllabus implemented from 2015 for Grade 10 and from 2016 for Grade 11. When a newer version is confirmed in force, the materials are reviewed. All the versions are listed on [Frameworks and short forms](/frameworks/#nie).
@@ -173,7 +185,7 @@ NCIT-E is **3 credits on the Sri Lanka Qualifications Framework (150 notional ho
 
 <figure class="diagram" markdown="0"><img src="img/hours.svg" alt="A bar of 150 notional hours: 45 contact and 15 practical make 60 guided hours, and 90 hours are independent study." loading="lazy"><figcaption>Where the 150 notional hours go.</figcaption></figure>
 
-So most of the work happens between sessions. Averaged over 15 teaching weeks, independent study is about six hours a week. Some weeks ask for more. Unit M2, How People Learn Computing, starts next week and carries 15 hours: 8 before Session 3, and 7 more by the end of teaching week 4. Plan your week around it now, not after the first deadline.
+So most of the work happens between sessions. Averaged over 15 teaching weeks, independent study is about six hours a week. Some weeks ask for more. Unit M2, How People Learn Computing, starts next week and carries 15 independent study hours: 8 before Session 3, and 7 more by the end of teaching week 4. Its sessions end in week 3, and its study runs one week longer. Plan your week around it now, not after the first deadline.
 
 ### Sessions
 
@@ -229,7 +241,7 @@ Taught activities use free tools only: Moodle, LibreOffice, H5P, Scratch and the
 
 ## 6. The six strands and your baseline practice profile
 
-Every NCIT level is built on the same six {% include term.html t="strand" text="strands" %}, adapted from the six aspects of the UNESCO ICT Competency Framework for Teachers. The strands keep their names at every level. What changes is the depth. At Essentials, they describe this:
+Every NCIT level is built on the same six {% include term.html t="strand" text="strands" %}, designed in alignment with the six aspects of the UNESCO ICT Competency Framework for Teachers (v3). The strands keep their names at every level. What changes is the depth. At Essentials, they describe this:
 
 | Strand | At Essentials, a teacher... | Notional hours in NCIT-E |
 |---|---|---|
@@ -241,7 +253,7 @@ Every NCIT level is built on the same six {% include term.html t="strand" text="
 | S6 Professional Learning | Reflects; joins a network | 8 |
 | | **Total** | **150** |
 
-<figure class="diagram" markdown="0"><img src="img/strands.svg" alt="Notional hours by strand: S1 5, S2 11, S3 65, S4 48, S5 13, S6 8." loading="lazy"><figcaption>Notional hours by strand, 150 in total.</figcaption></figure>
+<figure class="diagram" markdown="0"><img src="img/strands.svg" alt="Notional hours by strand: Policy and Context 5, Curriculum and Assessment 11, Pedagogy and Learning Design 65, Digital Skills and Tools 48, Organisation and Safeguarding 13, Professional Learning 8." loading="lazy"><figcaption>Notional hours by strand, 150 in total.</figcaption></figure>
 
 Pedagogy & Learning Design (S3) is the largest strand by design: NCIT-E is 43% pedagogy, 32% ICT content, and 25% policy, assessment, safeguarding and professional practice.
 
@@ -295,14 +307,16 @@ To pass you need 60% overall, with no component below 50%. Full details are on t
 
 ## 8. Today's session
 
-| Part | What we do | Session outcome |
-|---|---|---|
-| 1 | Welcome. What NCIT-E certifies, and why teaching ICT is its own job (sections 1 and 2) | 3 |
-| 2 | Pathway mapping: place a topic from your syllabus document in the national pathway (section 3) | 1 |
-| | Break | |
-| 3 | Version detective: work through planning scenarios with the version check (section 4) | 2 |
-| 4 | How the programme works: hours, sessions, practicals and attendance (section 5) | |
-| 5 | Start your baseline practice profile (section 6) | 3 |
+Session 1 of Cohort 1 ran in class only. From Session 2, every session also runs live on Microsoft Teams. The last column is for later runs of this session, and for catching up.
+
+| Part | What we do | Session outcome | If you join online |
+|---|---|---|---|
+| 1 | Welcome. What NCIT-E certifies, and why teaching ICT is its own job (sections 1 and 2) | | Type the learner belief you wrote down in the Teams chat. The tutor reads some out |
+| 2 | Pathway mapping: place a topic from your syllabus document in the national pathway (section 3) | 1 | Post your topic, its grade and its version in the Teams chat. Swap with a partner in a breakout room |
+| | Break | | |
+| 3 | Version detective: work through the five planning cards with the version check (section 4) | 2 | Work through the cards in a breakout room. Post your answers for one card in the Teams chat |
+| 4 | How the programme works: hours, sessions, practicals and attendance (section 5) | | Ask your questions in the Teams chat |
+| 5 | Start your baseline practice profile (section 6) | 3 | Use Demonstration 2, or the paper table in section 6 |
 
 ## 9. After this session: independent study
 

@@ -35,7 +35,7 @@ Think of the last lesson that did not reach someone. Usually the problem was not
 
 ## 2. Describe the barrier, not the learner
 
-In this workshop we describe a {% include term.html t="barrier" %} in the situation: "cannot see the screen from the back", "cannot follow instructions when the room is noisy". We do not use a label or a diagnosis. Two reasons:
+In this workshop we describe a {% include term.html t="barrier" %} in the situation: "cannot see the screen from the back", "cannot follow instructions when the room is noisy". We do not use a label or a diagnosis. For example, not "a slow learner", but "cannot finish a timed task when the mouse is hard to control". The first names the learner. The second names what to change. Two reasons:
 
 1. **Teachers rarely know a learner's diagnosis.** The lesson has to work without one.
 2. **A barrier points to a change.** "Cannot see the screen from the back" tells you what to change. A label does not.
@@ -45,7 +45,7 @@ In this workshop we describe a {% include term.html t="barrier" %} in the situat
 </div>
 
 <div class="box breaks" markdown="1">
-**Not every change helps everyone.** Some needs pull in different directions. High-contrast slides help one learner and cause glare for another. A busy, collaborative room helps some learners take part and stops others from hearing. So Universal Design for Learning means offering options, not finding one design that suits all. **And it does not remove individual adjustment.** A learner may still need a specific adjustment that no general design gives. **The classroom move:** when you check a changed plan, look for one change that helps one learner and makes things harder for another.
+**Not every change helps everyone.** Some needs conflict. High-contrast slides help one learner and cause glare for another. A busy, collaborative room helps some learners take part and stops others from hearing. So Universal Design for Learning means offering options, not finding one design that suits all. **And it does not remove individual adjustment.** A learner may still need a specific adjustment that no general design gives. **The classroom move:** when you check a changed plan, look for one change that helps one learner and makes things harder for another.
 </div>
 
 <div class="box mixups" markdown="1">
@@ -53,11 +53,11 @@ In this workshop we describe a {% include term.html t="barrier" %} in the situat
 
 **"Add an accessibility section at the end of the plan."** No. The changes belong inside each stage of the lesson. That is why the audit sheet goes through the lesson stage by stage.
 
-**"Wear a blindfold, to feel what it is like."** No. Pretending to have a disability makes light of real lives, and it teaches nothing about design. Audit the lesson, not the learner.
+**"Wear a blindfold, to feel what it is like."** No. Pretending to have a disability is disrespectful to people who live with one, and it teaches nothing about design. Audit the lesson, not the learner.
 </div>
 
 <div class="qc" data-answer="c" markdown="0">
-  <p class="qc-q">A Grade 7 plan gives instructions once, aloud, while the teacher demonstrates on a screen at the front. Which change serves representation, with no device and no cost?</p>
+  <p class="qc-q">A Grade 7 plan (Grades 6 to 9 material, 2018) gives instructions once, aloud, while the teacher demonstrates on a screen at the front. Which change serves representation, with no device and no cost?</p>
   <ul class="qc-opts">
     <li data-key="a">Give a prize to the first learner who finishes the task</li>
     <li data-key="b">Buy a larger screen for the classroom</li>
@@ -75,7 +75,7 @@ Online candidates find these as files in the Session 4 section of Moodle.
 *40 minutes. Grades 6 to 9: the National Institute of Education ICT material from 2018. One computer at the front, connected to a projector.*
 
 1. **Starter (5 minutes).** The teacher asks the class aloud: "Who knows what a folder is?" The first correct hand answers.
-2. **Demonstration (15 minutes).** The teacher shows, on the front computer, how to create a document, save it in a named folder, close it and open it again. The teacher talks through it at working speed, facing the screen.
+2. **Demonstration (15 minutes).** The teacher shows, on the front computer, how to create a document, save it in a named folder, close it and open it again. The teacher talks through it at normal speed, facing the screen.
 3. **Practice (10 minutes).** Learners come to the front computer one at a time and repeat the steps while the class watches. The teacher times each learner; the fastest wins a star.
 4. **Worksheet (8 minutes).** One crowded page in 10-point type: ten questions on the steps, answered in full sentences.
 5. **Homework (2 minutes).** "Save a file in a folder on your computer at home, and write down where it is."
@@ -92,7 +92,7 @@ Each card describes a barrier in the situation, not a diagnosis.
 | D | Reads well below the class level. A crowded worksheet stops them before they start |
 | E | Is new to the language the class is taught in. Follows a demonstration better than an explanation |
 | F | Has no device and no Internet access at home |
-| G | Loses focus in long stretches of one activity. Takes part when given a role |
+| G | Loses focus in long periods of one activity. Takes part when given a role |
 
 ### The audit sheet
 
@@ -127,8 +127,8 @@ Use it on any ICT lesson plan or resource. Tick, or write the change you will ma
 
 **Engagement: why learners take part**
 
-- Long stretches are broken into short tasks with a visible change of activity
-- Learners have roles in group and device work (driver, navigator, checker, recorder)
+- Long periods are broken into short tasks with a visible change of activity
+- Learners have roles in group and device work (driver: uses the keyboard; navigator: says what to do next; checker; recorder)
 - Taking part does not depend on volunteering to answer in front of the class
 - Home tasks need no device or Internet, or have an alternative in school
 
@@ -139,12 +139,12 @@ The session runs in class at NIBM and live on Microsoft Teams at the same time. 
 | Part | What we do | If you join online |
 |---|---|---|
 | 1 | Who did the last lesson miss? Write one learner from your own class whom a recent lesson did not reach, described by the barrier (section 2) | Type it in the Teams chat. The tutor adds it to the board |
-| 2 | The three principles, the dropped kerb and where it breaks (sections 1 and 2) | Watch the board on camera |
-| 3 | Barrier audit: groups audit the Grade 7 plan with two learner cards each (section 3) | Work in a breakout room, on the files from Moodle |
+| 2 | The three principles, the dropped kerb and where it breaks (sections 1 and 2) | Follow the slides shared in Teams. The tutor writes board notes on the slides too |
+| 3 | Barrier audit: groups audit the Grade 7 plan with two learner cards each (section 3) | Work in a Teams breakout room, on the files from Moodle |
 | | Break | |
-| 4 | Redesign: change the plan, and tag each change to its principle and the barrier it removes | The same, in your breakout room |
+| 4 | Redesign: change the plan, and tag each change to its principle and the barrier it removes | The same, in your Teams breakout room |
 | 5 | Gallery review: check another group's plan against the checklist. Look for a change that helps one card and hurts another | Post your group's plan in the Session 4 Moodle forum, review one other plan, and reply with one comment |
-| 6 | Your own plan: apply the checklist to the plan you brought, and change at least two barriers | The same, on your file |
+| 6 | Your own plan: apply the checklist to the plan you brought. Make at least one change for each principle, remove at least two barriers, and tag each change | The same, on your file |
 | 7 | Close: attendance and the outcome are recorded | The same |
 
 ## 5. What your changed plan must show
@@ -167,8 +167,8 @@ A missed practical session needs a documented make-up before assessment entry. F
 1. Read sections 1 to 3 of these notes.
 2. Audit the Grade 7 plan with **all seven** learner cards, on the audit sheet.
 3. Change the Grade 7 plan under the same rule: no added devices, no added cost.
-4. Apply the checklist to your own lesson plan and change at least two barriers, tagging each change to its principle.
+4. Apply the checklist to your own lesson plan. Make at least one change for each of the three principles, and remove at least two barriers. Tag each change with its principle and the barrier it removes.
 5. Upload the three pieces of work to Moodle.
-6. In a review of about 20 minutes with a tutor, in person or by call, explain two of your changes and one conflict between learner cards.
+6. In a review of about 20 minutes with a tutor, in person or by call, explain two of your changes and one conflict between learner cards. The tutor checks your own plan against the outcome: one change for each principle, and at least two barriers removed.
 
 Contact your tutor to arrange the review. A recording of the session is not part of the make-up.
