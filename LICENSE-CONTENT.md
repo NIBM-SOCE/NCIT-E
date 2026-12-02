@@ -20,6 +20,6 @@ separately under MIT; see [LICENSE](LICENSE).
   Certified ICT Teacher, NCIT, NCIT-E, NCIT-A and NCIT-P, and the certified badge, are not
   licensed. Credit as required by the licence does not imply endorsement.
 - **Certification.** Using or adapting this material does not confer, or permit anyone to
-  claim, an NCIT credential. Holders are verifiable only through the NIBM credential register.
+  claim, an NCIT credential. Holders who register can be verified on the public register at certified.teach.lk; the NIBM School of Computing and Engineering programme office confirms any award.
 - **Third-party material.** Material owned by others is identified where it appears and is
   used under its own terms.

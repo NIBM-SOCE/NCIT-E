@@ -3,7 +3,7 @@
 **Version:** v0.2 · **Date:** 2 December 2026  
 **Status:** Draft  
 **Owner:** Programme Lead  
-**Source:** NCIT KT Kit v4.0
+**Source:** NCIT KT Kit v4.1
 
 Candidate materials for NCIT-E, the Essentials level of the NIBM Certified ICT Teacher
 programme, School of Computing & Engineering, National Institute of Business Management.
@@ -28,7 +28,7 @@ Materials are posted unit by unit, once each unit pack has been reviewed and rel
 | Grade band | Grade 6 to A/L. You complete A2 and A3 in your own teaching band |
 | Composition | 43% pedagogy, 32% ICT content, 25% policy, assessment, safeguarding and professional practice |
 | Delivery language | English |
-| Schedule | Weekdays, 5.30 pm to 8.30 pm, on one or two weekdays a week |
+| Schedule | Weekdays, 5.00 pm to 8.00 pm, on one or two weekdays a week |
 | Mode | Every session runs in class at NIBM and live online on Microsoft Teams. You choose each time |
 | Standards | Designed in alignment with the UNESCO ICT Competency Framework for Teachers (v3). Mapped to the ISTE Standards for Educators |
 

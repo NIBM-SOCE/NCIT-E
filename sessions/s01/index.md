@@ -200,7 +200,7 @@ There are **20 sessions of 3 hours**: 15 contact sessions, one a week for 15 tea
 
 ### How you join
 
-Weekdays, 5.30 pm to 8.30 pm, on one or two weekdays a week. Join in class at NIBM or live online. You choose each time, for every session, including the practical sessions.
+Weekdays, 5.00 pm to 8.00 pm, on one or two weekdays a week. Join in class at NIBM or live online. You choose each time, for every session, including the practical sessions.
 
 ### Attendance
 
