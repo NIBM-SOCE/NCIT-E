@@ -13,7 +13,7 @@ before:
 
 Session 1 asked you to write down what your learners **seemed to believe** about one ICT concept, not just what they got wrong. This session is about that difference. Your learners do not arrive empty. They carry a picture of how things work, and they use it to predict. When the picture is wrong, explaining the right answer again rarely helps. You have to find the picture first, and then teach against it.
 
-This unit, Unit M2: How People Learn Computing, gives you ideas that every later unit uses. Units M3 to M7 apply them to hardware, software, networks, data and programming. So read these notes carefully. You will use the same words in every unit from now on.
+This unit, Unit M2: How People Learn Computing, gives you ideas that every later unit uses. The later units apply them: Unit M3 to hardware, Unit M4 to software, Unit M5 to networks, Unit M6 to data and Unit M7 to programming. So read these notes carefully. You will use the same words in every unit from now on.
 
 <div class="box tutor" markdown="1">
 **Examples from every band.** Each example names its band and its syllabus version. Grades 6 to 9: the National Institute of Education ICT material from 2018. Ordinary Level: the National Institute of Education syllabus implemented from 2015 (Grade 10) and from 2016 (Grade 11), with the competency level by its number. Advanced Level: the 2017 syllabus. Bring examples from your own band too.
@@ -40,7 +40,7 @@ A model shows itself when it meets a new case. To find out which model a learner
 This example sits in Ordinary Level Grade 10, competency level 5.2 (files and folders), in the syllabus implemented from 2015. The same beginner's model appears in Grade 6 to 9 classes and among adults.
 
 <div class="qc" data-answer="a" markdown="0">
-  <p class="qc-q">A Grade 9 learner can save, rename and open files without a mistake. How do you find out which model of files they hold?</p>
+  <p class="qc-q">A Grade 9 learner (Grades 6 to 9 material, 2018) can save, rename and open files without a mistake. How do you find out which model of files they hold?</p>
   <ul class="qc-opts">
     <li data-key="a">Ask them to predict what happens to a file in a case they have not practised</li>
     <li data-key="b">Ask them to show you the steps for saving again</li>
@@ -79,13 +79,13 @@ Take the learner belief you wrote down in Session 1. Answer the two questions: w
 </div>
 
 <div class="qc" data-answer="c" markdown="0">
-  <p class="qc-q">An Advanced Level learner writes: "After a = 5, b = a, a = 7, b is 7." Which part of the notional machine is missing?</p>
+  <p class="qc-q">An Advanced Level learner (2017 syllabus) writes: "After a = 5, b = a, a = 7, b is 7." Which part of the notional machine is missing?</p>
   <ul class="qc-opts">
-    <li data-key="a">That variables must have short names</li>
+    <li data-key="a">That a variable can change its value</li>
     <li data-key="b">That the computer reads the program from right to left</li>
     <li data-key="c">That assignment copies the value at that moment, and does not link the two names</li>
   </ul>
-  <div class="qc-why"><p>Answer: (c). The learner's model joins a and b, so a later change to a "flows" to b. The missing part is what assignment does: it copies the value 5 into b once. Changing a afterwards does not change b.</p></div>
+  <div class="qc-why"><p>Answer: (c). The learner's model joins a and b, so a later change to a "flows" to b. The missing part is what assignment does: it copies the value 5 into b once. Changing a afterwards does not change b. Option (a): the learner already knows this, because they changed a to 7.</p></div>
 </div>
 
 ## 3. Why a clear demonstration still loses learners
@@ -94,11 +94,11 @@ Most of us teach a new procedure by showing it: "Watch me. Click here, then here
 
 Your learners hold all of that in {% include term.html t="working-memory" %}, the part of the mind that holds what they are thinking about right now. It has room for only a few new things at once.
 
-<figure class="diagram" markdown="0"><img src="img/working-memory.svg" alt="Four slots of working memory are filled by one step of a fast demonstration: a new menu, a new word, a new shortcut and a new window. The teacher's next sentence and the next step have no room, so the learner loses the thread." loading="lazy"><figcaption>When working memory is full, the next thing you say has nowhere to go.</figcaption></figure>
+<figure class="diagram" markdown="0"><img src="img/working-memory.svg" alt="Four slots of working memory are filled by one step of a fast demonstration: a new menu, a new word, a new shortcut and a new window. The teacher's next sentence and the next step have no room, so the learner can no longer follow." loading="lazy"><figcaption>When working memory is full, the next thing you say has nowhere to go.</figcaption></figure>
 
-{% include term.html t="cognitive-load" text="Cognitive load" %} is how much a task asks working memory to hold at once. When the load is more than working memory can hold, the learner loses the thread. They are not lazy and not slow. The demonstration asked too much at once.
+{% include term.html t="cognitive-load" text="Cognitive load" %} is how much a task asks working memory to hold at once. When the load is more than working memory can hold, the learner can no longer follow. They are not lazy and not slow. The demonstration asked too much at once.
 
-**Count the new things in one step.** A teacher shows a Grade 7 class how to save a document, and says in one breath: "Press Control and S, choose Documents in the window, and type a name." For the teacher this is one step. For a beginner it holds four new things:
+**Count the new things in one step.** A teacher shows a Grade 7 class (Grades 6 to 9 material, 2018) how to save a document, and says all at once: "Press Control and S, choose Documents in the window, and type a name." For the teacher this is one step. For a beginner it holds four new things:
 
 1. a keyboard shortcut: two keys pressed together;
 2. a new window that opens over the work;
@@ -113,7 +113,7 @@ Four new things fill working memory. The teacher's next sentence has nowhere to 
 **"They did it with me, so they can do it alone."** Following a demonstration is not the same as being able to do it. The learner may have copied your clicks without building a model of what each click does.
 </div>
 
-In the session you watch a demonstration that is deliberately too fast, and you mark the moment you lost the thread. Then you count the new things in that step. Most people lose the thread at a step that brought three or four new things together.
+In the session you watch a demonstration that is deliberately too fast, and you mark the moment you could no longer follow. Then you count the new things in that step. Most people stop following at a step that brought three or four new things together.
 
 <div class="qc" data-answer="a" markdown="0">
   <p class="qc-q">You are showing a Grade 10 class how to make a new folder and save a file into it (competency level 5.2, syllabus implemented from 2015). Which change lowers the cognitive load most?</p>
@@ -200,7 +200,7 @@ More diagnostic questions from other bands:
 
 | Band and syllabus version | Misconception | Diagnostic question | The answer that shows the misconception |
 |---|---|---|---|
-| Ordinary Level Grade 10, levels 3.1 to 3.3 (number systems), syllabus implemented from 2015 | A binary number is read like a decimal number | "Which is larger: the binary number 100, or the decimal number 5?" | "The binary number 100." (It is 4.) |
+| Ordinary Level Grade 10, levels 3.1 to 3.3 (number systems), syllabus implemented from 2015 | A binary number is read like a decimal number | "Write the binary number 100 as a decimal number." | "100" or "one hundred". (It is 4.) |
 | Ordinary Level Grade 11, level 12.1, syllabus implemented from 2016 | Wi-Fi and the Internet are the same thing | "The cable from the router to the wall is pulled out. The router stays on. What do the Wi-Fi bars on your phone show?" | "No bars." (The bars stay full: the phone still reaches the router. Only the Internet beyond it is gone.) |
 | Grade 8. Grades 6 to 9 material, 2018 | An instruction outside a loop keeps watching | "This sprite has 'if touching edge, bounce' **before** a 'forever' loop that moves it. What does the sprite do at the edge?" | "It bounces." (The check ran once, at the start. The sprite moves to the edge and stays there.) |
 | Advanced Level, 2017 syllabus | Assignment links two names | "a = 5, then b = a, then a = 7. What is b?" | "7" |
@@ -217,21 +217,23 @@ In the session: write one diagnostic question for a misconception from your own 
   <p class="qc-q">Which question is diagnostic for the belief: "When I delete a photo I sent, it is removed everywhere"?</p>
   <ul class="qc-opts">
     <li data-key="a">"Is a deleted photo gone? Yes or no."</li>
-    <li data-key="b">"You delete a photo you sent to a friend. Who still has it?"</li>
+    <li data-key="b">"You send a photo to a friend, and your friend saves it on their phone. Then you delete it from your own phone. Who still has it?"</li>
     <li data-key="c">"Define deletion."</li>
   </ul>
-  <div class="qc-why"><p>Answer: (b). A learner with this belief answers "nobody", and you can predict that. Option (a) can be guessed. Option (c) tests a definition, not the model.</p></div>
+  <div class="qc-why"><p>Answer: (b). The friend still has their saved copy. A learner with this belief answers "nobody", and you can predict that. The question says what each person did, so the answer does not depend on which messaging app is used. Option (a) can be guessed. Option (c) tests a definition, not the model.</p></div>
 </div>
 
 ## 7. Today's session
 
 The session runs in class at NIBM and live on Microsoft Teams at the same time. Every activity has a way to take part online.
 
+The three opening questions in part 1: "While a document is open, where is it?", "After x = x + 1, what happened to the old value?" and "The Wi-Fi bars are full, but nothing loads. Why?" Answer them as your learners would, not as you would.
+
 | Part | What we do | Session outcome | If you join online |
 |---|---|---|---|
 | 1 | Opening questions: answer three questions as your learners would (sections 1 and 2) | 1 | Type your three answers in the Teams chat |
 | 2 | Mental models and the notional machine: read three learners' explanations in pairs (sections 1 and 2) | 1 | Pairs work in breakout rooms |
-| 3 | Why demonstrations lose learners: mark where you lost the thread (section 3) | 2 | Watch the shared screen. Type STOP in the chat when you lose the thread |
+| 3 | Why demonstrations lose learners: mark where you stopped following (section 3) | 2 | Watch the shared screen. Type STOP in the Teams chat when you can no longer follow |
 | | Break | | |
 | 4 | Worked examples and fading: start redesigning your own demonstration (section 4) | 2 | Work on paper or in a file, and share in your breakout room |
 | 5 | Misconceptions as models: write a diagnostic question, swap and predict (sections 5 and 6) | 3 | Swap in a breakout room, or post in the Session 2 Moodle forum |

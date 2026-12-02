@@ -30,7 +30,7 @@ Many programming lessons start with a blank screen: "Write a program that..." A 
 <figure class="diagram" markdown="0"><img src="img/primm.svg" alt="Five steps in order: Predict (read the code and say what it will do, without running it), Run (compare the result with the prediction), Investigate (trace it, change one value, explain each line), Modify (change it to do something a little different), Make (write a new program with the same idea)." loading="lazy"><figcaption>The five PRIMM steps, always in this order.</figcaption></figure>
 
 <div class="box key" markdown="1">
-**Prediction comes first.** A learner who predicts before running shows you their model. When the run does not match, the learner wants to know why. That is the moment the model can change. A learner who runs first just sees the answer.
+**Prediction comes first.** A learner who predicts before running shows you their model. When the run does not match, the learner wants to know why. That is the moment the model can change. The computer only shows the result. The learner compares it with the prediction, and you ask why the two differ. A learner who runs first just sees the answer.
 </div>
 
 **A worked sequence for Ordinary Level.** Grade 11, competency level 10.7 (basic iteration), syllabus implemented from 2016. The code is written in the pseudocode your class uses.
@@ -58,7 +58,7 @@ PRINT total
   <ul class="qc-opts">
     <li data-key="a">To save time on the computers</li>
     <li data-key="b">So that learners can copy the right answer from the screen</li>
-    <li data-key="c">So that each learner's model shows before the computer corrects it</li>
+    <li data-key="c">So that each learner's model shows before they see what the program does</li>
   </ul>
   <div class="qc-why"><p>Answer: (c). A prediction is a test of the learner's model, the same move as a diagnostic question in Session 2. If the learner runs first, the model never shows, and the wrong one can survive.</p></div>
 </div>
@@ -92,8 +92,10 @@ Every unplugged activity also leaves something out. So every one you design stat
 | Activity | How it works | It teaches | It cannot show |
 |---|---|---|---|
 | Binary cards. Ordinary Level Grade 10, levels 3.1 to 3.3 (number systems), syllabus implemented from 2015 | Five cards with 1, 2, 4, 8 and 16 dots, face up or face down, make every number from 0 to 31 | Place value in base 2, and why each place doubles | How hardware really stores a bit |
-| Chalk sorting network. Any band: it is not tied to one syllabus level | Six learners with number cards walk along chalk lines on the floor. Where two lines meet, the two learners compare and swap | That a fixed set of comparisons can put any order of numbers into order | That most programs compare one pair at a time, one after another |
+| Chalk sorting network. Any band: it is not tied to one syllabus level | Six learners, each with a number card, stand in a row of six chalk boxes. In rounds 1, 3 and 5, boxes 1 and 2, 3 and 4, and 5 and 6 compare. In rounds 2, 4 and 6, boxes 2 and 3, and 4 and 5 compare. If the larger number is on the left, the two swap. After round 6 the row is in order | That a fixed set of comparisons can put any order of numbers into order | That most programs compare one pair at a time, one after another |
 | Packet Post. Advanced Level, 2017 syllabus; Ordinary Level Grade 11, competency 12 (the Internet), syllabus implemented from 2016 | A message is cut into numbered slips. Classmates pass the slips across the room by different routes. The receiver puts them back in order | Messages travel in numbered pieces, by different routes, and are put back together | The speed and the size of a real network |
+
+**Check the sorting network before you teach it.** Start with the numbers in reverse order, 6 5 4 3 2 1, the hardest start. After each round the row reads: 5 6 3 4 1 2, then 5 3 6 1 4 2, then 3 5 1 6 2 4, then 3 1 5 2 6 4, then 1 3 2 5 4 6, then 1 2 3 4 5 6. Six rounds sort any starting order of six numbers. Five rounds are not always enough.
 
 <div class="box key" markdown="1">
 Say what an activity cannot show. Then it does not become a new misconception. This is the same habit as teaching where an analogy breaks (section 5).
@@ -101,7 +103,7 @@ Say what an activity cannot show. Then it does not become a new misconception. T
 
 **Every learner has a role.** An unplugged activity where four learners act and thirty-six watch is a demonstration, not an activity. Give the watchers a job: predicting the next swap, checking the order, keeping the trace table.
 
-**If you join online,** the activity is shown on camera. You take part at home with paper: cut five binary cards from a page, or draw the sorting network and move numbered slips along it.
+**If you join online,** the activity is shown on camera. You take part at home with paper: cut five binary cards from a page, or draw the six boxes and move numbered slips through the six rounds.
 
 ## 4. Teaching with few devices: taking turns
 
@@ -136,7 +138,7 @@ An analogy explains a new idea by comparing it with something learners already k
 
 | Analogy | It explains | Where it breaks | Classroom move |
 |---|---|---|---|
-| Memory is a desk. Ordinary Level Grade 10, competency 2 (computer hardware), syllabus implemented from 2015 | A working space for what is in use now | A desk keeps its papers overnight. Memory loses everything when the power goes off | Ask: "What happens to the papers on the desk when the power goes off?" Then show it: type a document, switch off without saving |
+| Main memory (random-access memory, RAM) is a desk. Ordinary Level Grade 10, competency 2 (computer hardware), syllabus implemented from 2015 | A working space for what is in use now | A desk keeps its papers overnight. Main memory loses everything when the power goes off. Work saved to storage stays | Ask: "What happens to the papers on the desk when the power goes off?" Then show it: type a document, switch off without saving |
 | A variable is a box. Ordinary Level Grade 11, level 10.4 (data types), syllabus implemented from 2016; Advanced Level, 2017 syllabus | A named place that holds a value | A box can hold two things. A variable holds one. A new value replaces the old one | Store a second value in the variable. Ask: "What is in the box now?" |
 | The Internet is the post. Ordinary Level Grade 11, competency 12 (the Internet), syllabus implemented from 2016 | Addresses and routes | The post does not cut a letter into numbered pieces that travel by different routes | Run the Packet Post activity (section 3) |
 
