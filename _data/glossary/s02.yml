@@ -1,0 +1,20 @@
+# Words first taught in Session 2. Key: lower-case words joined by hyphens.
+# Use in pages as {% include term.html t="mental-model" %}. Later sessions use these, never redefine them.
+mental-model:
+  term: "mental model"
+  def: "A learner's picture of how something works. They use it to predict what will happen. A model can be useful and still predict wrongly in a new case."
+notional-machine:
+  term: "notional machine"
+  def: "A simple model of the computer that a learner needs in their head to predict what a program or tool will do. It is not the real hardware. It is the part of the computer's behaviour the learner must picture correctly."
+working-memory:
+  term: "working memory"
+  def: "The part of the mind that holds what you are thinking about right now. It has room for only a few new things at once."
+cognitive-load:
+  term: "cognitive load"
+  def: "How much a task asks working memory to hold at once. When the load is more than working memory can hold, the learner loses the thread."
+worked-example:
+  term: "worked example"
+  def: "A problem solved step by step in front of the learner, with the reason for each step. The learner studies the steps before trying a problem alone."
+fading:
+  term: "fading"
+  def: "Giving less help in each new worked example, so that learners do more of the steps themselves each time, until they do the whole task."
