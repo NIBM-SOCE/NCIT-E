@@ -1,0 +1,20 @@
+# Words first taught in Session 3. Key: lower-case words joined by hyphens.
+# Use in pages as {% include term.html t="primm" %}. Later sessions use these, never redefine them.
+primm:
+  term: "PRIMM"
+  def: "Five steps for teaching with code, always in this order: Predict, Run, Investigate, Modify, Make. Learners read and predict code before they write their own."
+trace-table:
+  term: "trace table"
+  def: "A table on paper or on the board with one column for each variable and one row for each step. Learners fill it in to follow a program by hand, without a computer."
+semantic-wave:
+  term: "semantic wave"
+  def: "The shape of a good explanation over time: it moves down from a general idea to a concrete example, and back up to the general idea, more than once."
+unplugged-activity:
+  term: "unplugged activity"
+  def: "An activity that teaches a computing idea with only chalk, paper and learners, without a computer. Each one should state what it cannot show."
+rotation:
+  term: "taking turns (rotation)"
+  def: "A plan that moves groups of learners between a few devices and a task without devices, so that every learner has stated hands-on time."
+breaking-point:
+  term: "breaking point"
+  def: "The place where an analogy stops matching the computing idea. Teaching it on purpose stops the analogy from becoming a new misconception."

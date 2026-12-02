@@ -1,0 +1,17 @@
+# Words first taught in Session 4. Key: lower-case words joined by hyphens.
+# Use in pages as {% include term.html t="universal-design-for-learning" %}. Later sessions use these, never redefine them.
+universal-design-for-learning:
+  term: "Universal Design for Learning"
+  def: "A way to plan lessons for the whole range of learners before you teach, instead of fixing a lesson for one learner after it has failed them. It has three principles: engagement, representation, and action and expression."
+barrier:
+  term: "barrier"
+  def: "Something in a lesson or a resource that stops a learner from taking part or learning. A barrier is described in the situation (\"cannot see the screen from the back\"), not as a label on the learner."
+engagement:
+  term: "engagement"
+  def: "The first principle of Universal Design for Learning: the why of learning. Give learners reasons and ways to take part, and keep them taking part."
+representation:
+  term: "representation"
+  def: "The second principle of Universal Design for Learning: the what of learning. Give the content in more than one way, so that it reaches every learner."
+action-and-expression:
+  term: "action and expression"
+  def: "The third principle of Universal Design for Learning: the how of learning. Give learners more than one way to show what they know."

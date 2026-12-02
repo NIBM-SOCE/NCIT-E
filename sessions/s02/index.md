@@ -138,7 +138,7 @@ Here is a redesign for Ordinary Level Grade 10, competency level 7.6 (relative a
 The same pattern works without a computer: write the three examples on the board, cover the learners' steps, and let pairs complete them on paper.
 
 <div class="box task" markdown="1">
-Take the demonstration you brought. Count the new things in each step. Mark any step with more than one new thing, and split it. Then plan three examples with fading help. This is the start of Task 2 (section 7).
+Take the demonstration you brought. Count the new things in each step. Mark any step with more than one new thing, and split it. Then plan three examples with fading help. This is the start of Task 2 (section 8).
 </div>
 
 ## 5. Misconceptions are models, not slips
