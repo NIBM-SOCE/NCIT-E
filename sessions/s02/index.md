@@ -115,14 +115,14 @@ Four new things fill working memory. The teacher's next sentence has nowhere to 
 
 In the session you watch a demonstration that is deliberately too fast, and you mark the moment you lost the thread. Then you count the new things in that step. Most people lose the thread at a step that brought three or four new things together.
 
-<div class="qc" data-answer="b" markdown="0">
+<div class="qc" data-answer="a" markdown="0">
   <p class="qc-q">You are showing a Grade 10 class how to make a new folder and save a file into it (competency level 5.2, syllabus implemented from 2015). Which change lowers the cognitive load most?</p>
   <ul class="qc-opts">
-    <li data-key="a">Show the whole procedure faster, so that it ends before learners get tired</li>
-    <li data-key="b">Bring in one new thing per step, and let learners do each step before the next</li>
+    <li data-key="a">Bring in one new thing per step, and let learners do each step before the next</li>
+    <li data-key="b">Show the whole procedure faster, so that it ends before learners get tired</li>
     <li data-key="c">Explain the reason for each click while you are clicking</li>
   </ul>
-  <div class="qc-why"><p>Answer: (b). Fewer new things at once means less for working memory to hold. Option (a) puts more into the same time. Option (c) adds talk on top of new actions, which raises the load at the moment it is already highest.</p></div>
+  <div class="qc-why"><p>Answer: (a). Fewer new things at once means less for working memory to hold. Option (b) puts more into the same time. Option (c) adds talk on top of new actions, which raises the load at the moment it is already highest.</p></div>
 </div>
 
 ## 4. Worked examples and fading help
