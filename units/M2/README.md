@@ -1,9 +1,9 @@
 # M2: How People Learn Computing
 
-**Version:** v0.2 · **Date:** 2 December 2026  
+**Version:** v0.3 · **Date:** 3 December 2026  
 **Status:** Draft  
 **Owner:** Programme Lead  
-**Source:** NCIT KT Kit v4.0
+**Source:** NCIT KT Kit v4.1
 
 ## Hours
 
@@ -27,4 +27,4 @@ Accessibility and inclusive design (UDL) workshop, S04. Closes M2 so that access
 
 ## Materials
 
-Session notes, slides (PDF) and activities are in the Coursebook, at `sessions/s02/`, `sessions/s03/` and `sessions/s04/`. They were issued without review by owner direction and stay provisional until reviewed. The rest of the unit pack is not yet released.
+Each session page in the Coursebook (`sessions/s02/`, `sessions/s03/`, `sessions/s04/`) carries the session notes, quick checks, the independent study tasks with their readings (linked at the publisher) and checklists, the slides (PDF) and the sheets (PDF, with Word copies where you write). They were issued without review by owner direction and stay provisional until reviewed. The instructor notes and tutor materials are not public.

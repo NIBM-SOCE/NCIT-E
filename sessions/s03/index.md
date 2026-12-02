@@ -10,6 +10,12 @@ outcomes:
 before:
   - "Your three diagnostic questions from Task 3, and the replies you received in the Session 2 Moodle forum"
   - "The number of working devices in one class you teach, and the number of learners in that class"
+sheets:
+  - { file: s03-a-primm, title: "Sheet S03-A: The PRIMM steps, as learners", use: "Part 2, and the start of Task 4", word: true }
+  - { file: s03-b-binary-cards, title: "Sheet S03-B: Binary cards", use: "Part 3. Print on card and cut, or draw your own", word: false }
+  - { file: s03-c-sorting-network, title: "Sheet S03-C: Chalk sorting network", use: "Part 3. Page 1 is the home version", word: false }
+  - { file: s03-d-taking-turns, title: "Sheet S03-D: Taking turns, plan and role cards", use: "Part 4, and the start of Task 6", word: true }
+  - { file: s03-e-design-sheet, title: "Sheet S03-E: Design sheet for an unplugged activity and an analogy", use: "Parts 3 and 5, and the start of Tasks 5 and 7", word: true }
 ---
 
 In Session 2 you learned to find the model a learner holds. This session is about the next step: **teaching so that the right model forms in the first place**. It gives you four tools. Each one works with chalk and paper, and each one needs the ideas from Session 2.
@@ -176,14 +182,63 @@ The session runs in class at NIBM and live on Microsoft Teams at the same time. 
 
 ## 7. After this session: independent study
 
-Seven notional hours. Weeks 3 and 4 each have two sessions, so these four tasks are due at the **end of teaching week 4**. Your tutor posts the reading for Task 4 in the Session 3 section of Moodle.
+Seven notional hours. Weeks 3 and 4 each have two sessions, so these four tasks are due at the **end of teaching week 4**. Post each one in the Session 3 section of Moodle. The reading and sheets are listed below the table.
 
 | Task | Session outcome | Notional hours | What to do |
 |---|---|---|---|
-| Task 4: The PRIMM steps | 1 | 2 | Read the reading on PRIMM and semantic waves (0.5 hours). Write a PRIMM sequence for a code fragment or procedure from your own band, with its syllabus version. Mark at least one point where the explanation goes down to an example and back up to the idea (1.5 hours) |
-| Task 5: Unplugged | 2 | 2 | Design an unplugged activity for an idea from your own band. Give every learner a role, and state what the activity cannot show |
-| Task 6: Taking turns | 3 | 1.5 | Write a plan of groups and rounds for a real class you teach, with your real device count. State each learner's hands-on time and the task without devices |
-| Task 7: Analogy | 4 | 1.5 | Write an analogy for an idea your learners find hard. State where it breaks, and the classroom move that teaches the break |
+| Task 4: The PRIMM steps | 1 | 2 | Read the reading on PRIMM and semantic waves (0.5 hours). Write a PRIMM sequence for a code fragment or procedure from your own band, with its syllabus version. Mark at least one point where the explanation goes down to an example and back up to the idea (1.5 hours). Post it on Moodle |
+| Task 5: Unplugged | 2 | 2 | Design an unplugged activity for an idea from your own band. Give every learner a role, and state what the activity cannot show. Post it on Moodle |
+| Task 6: Taking turns | 3 | 1.5 | Write a plan of groups and rounds for a real class you teach, with your real device count. State each learner's hands-on time and the task without devices. Post it on Moodle |
+| Task 7: Analogy | 4 | 1.5 | Write an analogy for an idea your learners find hard. State where it breaks, and the classroom move that teaches the break. Post it on Moodle |
 | | | **7** | |
 
-**Your Unit M2 lesson segment, also due at the end of week 4.** Put your Session 2 and Session 3 work together into a 20-minute lesson segment for **one** misconception from your own band: the diagnostic question that finds it (Task 3); a worked example with fading or a PRIMM sequence (Task 2 or Task 4); one unplugged or few-device activity (Task 5 or Task 6); one analogy with its breaking point (Task 7); and the changes you make in Session 4. It gets feedback only, not a mark, and you can develop it into your lesson package for assessment. It needs no new hours: it puts together work already counted.
+**The reading** for Task 4: two short research summaries for computing teachers, from the Raspberry Pi Foundation, about 1,000 words each, on the publisher's site: [PRIMM](https://static.raspberrypi.org/files/curriculum/quickreads/11-Pedagogy_Summary_PRIMM_V4_2023.pdf) and [Semantic waves](https://static.raspberrypi.org/files/curriculum/quickreads/6-Pedagogy_Summary_Semantic_Waves_2025_en-gb.pdf). Your tutor also posts the links on Moodle.
+
+**The sheets** for the session, and the starts of Tasks 4 to 7, are at the end of this page, as a PDF to print and, where you write on them, a Word file to type into.
+
+**Your Unit M2 lesson segment, also due at the end of week 4.** Put your Session 2 and Session 3 work together into a 20-minute lesson segment for **one** misconception from your own band: the diagnostic question that finds it (Task 3); a worked example with fading or a PRIMM sequence (Task 2 or Task 4); one unplugged or few-device activity (Task 5 or Task 6); one analogy with its breaking point (Task 7); and the changes you make in Session 4. It gets feedback only, not a mark, and you can develop it into your lesson package for assessment. It needs no new hours: it puts together work already counted. Upload it to the Session 3 section of Moodle.
+
+## 8. Checklists for your tasks
+
+Use these before you post. Each one restates what the task asks, as points you can tick. They are for your own check, not a marking scheme.
+
+**Task 4: the PRIMM sequence**
+
+- It uses a code fragment or procedure from my own band, with its syllabus version
+- It has all five steps, in order: Predict, Run, Investigate, Modify, Make
+- Learners write their prediction, alone, before anything runs
+- Investigate asks learners to trace the code, change one value, or explain a line
+- Modify changes the program a little; Make asks for a new program with the same idea
+- I marked at least one point where the explanation goes down to an example and back up to the idea
+
+**Task 5: the unplugged activity**
+
+- It teaches a named idea from my own band, with its syllabus version
+- It needs only chalk, paper and learners
+- Every learner has a role, including those who watch
+- I stated what the activity cannot show
+
+**Task 6: the taking-turns plan**
+
+- It is for a real class I teach, with the real number of learners and working devices
+- Every group has a turn at a device, and the opening time is counted
+- The rounds add up to the length of the lesson
+- Each learner's hands-on time is stated in minutes
+- At a device, learners have roles, and the roles change
+- The task without devices has the same learning purpose: no copying notes while waiting
+
+**Task 7: the analogy**
+
+- It is for an idea my learners find hard, from my own band, with its syllabus version
+- It says what the analogy explains
+- It states at least one point where the analogy breaks
+- It gives the classroom move that teaches the break
+
+**The lesson segment**
+
+- It is about 20 minutes, for one misconception from my own band
+- It has the diagnostic question that finds the misconception (Task 3)
+- It has a worked example with fading, or a PRIMM sequence (Task 2 or Task 4)
+- It has one unplugged or few-device activity (Task 5 or Task 6)
+- It has one analogy with its breaking point (Task 7)
+- It shows the changes I made in Session 4

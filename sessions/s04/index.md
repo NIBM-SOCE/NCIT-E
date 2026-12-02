@@ -6,7 +6,12 @@ outcomes:
   - "Revise an ICT lesson plan against the three Universal Design for Learning (UDL) principles, given the plan and a set of learner profile cards, so that each principle is met by at least one named change and at least two barriers named on the cards or the accessibility checklist are removed."
 before:
   - "One lesson plan from your own teaching: on paper in class, or as a file if you join online"
-  - "If you join online: the workshop files from the Session 4 section of Moodle (the audit lesson plan, the learner cards, the audit sheet and the checklist below)"
+  - "If you join online: the workshop files (the audit lesson plan, the learner cards, the audit sheet and the checklist), from the end of this page or the Session 4 section of Moodle"
+sheets:
+  - { file: s04-a-audit-lesson-plan, title: "Sheet S04-A: The audit lesson plan", use: "Parts 3 and 4, and the make-up", word: true }
+  - { file: s04-b-learner-cards, title: "Sheet S04-B: Learner cards", use: "Parts 3 and 4. Print on card and cut", word: false }
+  - { file: s04-c-audit-sheet, title: "Sheet S04-C: The audit sheet", use: "Parts 3 and 4, and the make-up", word: true }
+  - { file: s04-d-checklist, title: "Sheet S04-D: The checklist", use: "Parts 5 and 6, and the make-up", word: true }
 ---
 
 This is a **practical session**: a three-hour workshop with no independent study after it. It closes Unit M2, so that accessibility frames every content unit that follows. You leave with one of your own lesson plans changed, and a checklist you can use on every plan from now on.
@@ -68,7 +73,7 @@ In this workshop we describe a {% include term.html t="barrier" %} in the situat
 
 ## 3. The workshop materials
 
-Online candidates find these as files in the Session 4 section of Moodle.
+They are also files, at the end of this page and in the Session 4 section of Moodle: a PDF to print, and a Word file to type into if you join online.
 
 ### The audit lesson plan: Grade 7, "Saving and finding a file"
 

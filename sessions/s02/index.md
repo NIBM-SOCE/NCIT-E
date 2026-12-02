@@ -9,6 +9,11 @@ outcomes:
 before:
   - "The learner belief you wrote down in Session 1 (the task in section 2 of the [Session 1 notes](../s01/)): what your learners seemed to believe about one ICT concept"
   - "One demonstration you give in your own teaching, written as a list of steps. Paper is fine. You will redesign it"
+sheets:
+  - { file: s02-b-three-learners, title: "Sheet S02-B: Three learners explain", use: "Part 2, in pairs", word: true }
+  - { file: s02-c-worked-examples, title: "Sheet S02-C: Worked examples with fading", use: "Part 4, and the start of Task 2", word: true }
+  - { file: s02-d-diagnostic-swap, title: "Sheet S02-D: Diagnostic question swap sheet", use: "Part 5, and Task 3", word: true }
+  - { file: task-1-four-learners, title: "Task 1: Four more learners explain", use: "Independent study, Task 1", word: true }
 ---
 
 Session 1 asked you to write down what your learners **seemed to believe** about one ICT concept, not just what they got wrong. This session is about that difference. Your learners do not arrive empty. They carry a picture of how things work, and they use it to predict. When the picture is wrong, explaining the right answer again rarely helps. You have to find the picture first, and then teach against it.
@@ -241,13 +246,49 @@ The three opening questions in part 1: "While a document is open, where is it?",
 
 ## 8. After this session: independent study
 
-Eight notional hours, to complete before Session 3. Unit M2 has 15 independent study hours in all; the other seven follow Session 3. Your tutor posts the readings in the Session 2 section of Moodle.
+Eight notional hours, to complete before Session 3. Unit M2 has 15 independent study hours in all; the other seven follow Session 3. The readings and sheets are listed below the table.
 
 | Task | Session outcome | Notional hours | What to do |
 |---|---|---|---|
-| Task 1: Mental models | 1 | 2 | Read the reading on mental models and the notional machine (1 hour). Then analyse four more learner explanations, which your tutor posts: for each, the model the learner holds and the missing part of the notional machine (1 hour). Post your analysis on Moodle |
+| Task 1: Mental models | 1 | 2 | Read the reading on mental models and the notional machine (1 hour). Then analyse four more learner explanations, on the Task 1 sheet: for each, the model the learner holds and the missing part of the notional machine (1 hour). Post your analysis on Moodle |
 | Task 2: Worked examples | 2 | 3 | Read the reading on cognitive load and worked examples (1 hour). Redesign the demonstration you brought as three worked examples with fading help, using the two rules in section 4 (2 hours). Post your redesign on Moodle |
 | Task 3: Diagnostic questions | 3 | 3 | Write three diagnostic questions for misconceptions you have seen in your own class, each with its band and syllabus version (1.5 hours). Post them in the Session 2 Moodle forum, and predict the misconception answer for two colleagues' questions (1 hour). Revise your own questions after the replies (0.5 hours) |
 | | | **8** | |
 
+**The readings.** Short research summaries for computing teachers, from the Raspberry Pi Foundation, about 1,000 words each. Read them on the publisher's site; your tutor also posts the links on Moodle.
+
+- Task 1: [Alternative conceptions](https://static.raspberrypi.org/files/curriculum/quickreads/19-Pedagogy_Summary_Alternative_Conceptions_V3_2023.pdf) and [Code tracing](https://static.raspberrypi.org/files/curriculum/quickreads/14-Pedagogy_Summary_Code_Tracing_V4_2023.pdf), which describes the notional machine
+- Task 2: [Cognitive load theory](https://static.raspberrypi.org/files/curriculum/quickreads/1-Pedagogy_Summary_Cognitive_Load_Theory_V14b_2023.pdf) and [Worked examples](https://static.raspberrypi.org/files/curriculum/quickreads/2-Pedagogy_Summary_Worked_Examples_V6_2023.pdf), which describes fading
+
+**The sheets** for the session and for Task 1 are at the end of this page, as a PDF to print and a Word file to type into.
+
 Keep all three. At the end of teaching week 4 you put them together into a short lesson segment for one misconception, which you can develop into your lesson package for assessment.
+
+## 9. Checklists for your tasks
+
+Use these before you post. Each one restates what the task asks, as points you can tick. They are for your own check, not a marking scheme.
+
+**Task 1: each learner's explanation**
+
+- I named the model: what the learner believes, in words the learner could agree with
+- I named the part of the notional machine that is missing, not only "the learner is confused"
+- I wrote a new case, and what this learner would predict for it
+- I described what the learner believes, not a label for the learner
+
+**Task 2: the redesign**
+
+- I counted the new things in each step of my demonstration
+- Each step now adds no more than one new thing
+- In example 1, the teacher does every step and says why
+- Each later example gives less help, and learners do more of the steps
+- After the last example, learners do a whole task alone
+- The redesign names its band and syllabus version
+
+**Task 3: each diagnostic question**
+
+- It aims at one named misconception, from my own class
+- A learner with that misconception gives an answer I can predict, and I wrote that answer down
+- That answer looks different from a careless slip
+- It cannot be answered by guessing: it is not a yes-or-no question, and it does not ask for a definition
+- It names its band and syllabus version
+- I predicted the misconception answer for two colleagues' questions, and revised my own after the replies
